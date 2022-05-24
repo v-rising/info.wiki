@@ -9,3 +9,6 @@ A --> C[CT] --> C1[Client Metadata Dump]
 A --> D[VD] --> D1[Various Dumps]
 A --> E[AD] --> E1[Asset Dumps]
 ```
+
+
+This is a public wiki but ya probably should just clone this wiki ;)

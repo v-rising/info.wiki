@@ -1,0 +1,25 @@
+Type: Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag:
+	Base Class: 
+		Unity.Properties.ContainerPropertyBag`1<ProjectM.CharacterHUDEntryCollection>
+
+	Interfaces:
+
+	Nested Types:
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/CharacterEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BaseUnitEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BaseUnitNamedEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BaseUnitShortEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BloodTypeEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BossUnitEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/EliteUnitEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/EliteUnitNamedEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/VampireHunterEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/BaseUnitTraderEntry_Property
+		Unity.Properties.Generated.ProjectM_CharacterHUDEntryCollection_PropertyBag/SiegeUnitEntry_Property
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x02BCC1B0
+		Ram Offset 0x182bcd3b0
+		Virtual Method Slot: 65535

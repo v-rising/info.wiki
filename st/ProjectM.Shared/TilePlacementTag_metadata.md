@@ -1,0 +1,6 @@
+Type: ProjectM.TilePlacementTag:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		Unity.Entities.IComponentData

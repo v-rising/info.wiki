@@ -1,0 +1,2 @@
+Type: Script_ApplyBuffOnAllWithBuff_Cast_DataServer
+

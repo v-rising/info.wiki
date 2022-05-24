@@ -1,0 +1,2 @@
+Type: Script_Gorgon_Rush_Consume_DataServer
+

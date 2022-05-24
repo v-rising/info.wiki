@@ -1,0 +1,2 @@
+Type: Example_ExplosiveBarrel_DataShared
+

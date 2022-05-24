@@ -1,0 +1,2 @@
+Type: AbilityProjectileFanOnGameplayEvent_DataServer
+

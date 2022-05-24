@@ -1,0 +1,58 @@
+Type: ProjectM.Network.Snapshot_cccggcfdkg:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+
+	Static Field: CodeGen_EstimatedSnapshotSize
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 1
+
+	Static Field: FrameChanged_IndexCount
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0
+
+	Static Field: FrameChanged_ComponentCount
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0
+
+	Method: SerializeSnapshot:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x035C33A0
+		Ram Offset 0x1835c3fa0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: netBuffer
+			Type: Stunlock.Network.NetBufferOut
+			Default Value: 
+		Parameter 1:
+			Name: frameChanged
+			Type: Unity.Entities.DynamicBuffer`1<ProjectM.Network.SnapshotFrameChangedBuffer>
+			Default Value: 
+		Parameter 2:
+			Name: data
+			Type: ProjectM.Network.SerializeEntityParams
+			Default Value: 
+	Method: DeserializeSnapshot:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x035C3310
+		Ram Offset 0x1835c3f10
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: netBuffer
+			Type: Stunlock.Network.NetBufferIn
+			Default Value: 
+		Parameter 1:
+			Name: data
+			Type: ProjectM.Network.DeserializeEntityParams
+			Default Value: 

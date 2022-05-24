@@ -1,0 +1,2 @@
+Type: Script_ApplyExclusiveSiegeBuff_DataServer
+

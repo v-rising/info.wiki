@@ -1,0 +1,2 @@
+Type: IPersistenceCompatibilityComparable`1
+

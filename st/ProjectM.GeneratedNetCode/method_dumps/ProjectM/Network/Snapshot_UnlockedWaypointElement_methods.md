@@ -1,0 +1,2 @@
+Type: Snapshot_UnlockedWaypointElement
+

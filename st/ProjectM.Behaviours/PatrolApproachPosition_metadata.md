@@ -1,0 +1,111 @@
+Type: ProjectM.Behaviours.PatrolApproachPosition:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		ProjectM.Behaviours.ITickableBehaviourTreeNode
+		ProjectM.Behaviours.IAbortableBehaviourTreeNode
+
+	Field: PositionRegister
+		Type: ProjectM.Behaviours.SharedField`1<Unity.Mathematics.float3>
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Static Field: MIN_SPEED_FACTOR
+		Type: System.Single
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0.5
+
+	Static Field: MAX_SPEED_FACTOR
+		Type: System.Single
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 2
+
+	Static Field: STAND_STILL_DISTANCE_MIN
+		Type: System.Single
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0.1
+
+	Static Field: STAND_STILL_DISTANCE_MAX
+		Type: System.Single
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0.3
+
+	Field: IsStationary
+		Type: ProjectM.Behaviours.PrivateField`1<System.Boolean>
+		Offset in Defining Type: 0x4
+		Has Default: False
+
+	Field: SeekedDistance
+		Type: System.Single
+		Offset in Defining Type: 0x8
+		Has Default: False
+
+	Method: Tick:
+		Accessibility: Public
+		Return Type: ProjectM.Behaviours.BehaviourTreeResult
+		File Offset 0x00CF5220
+		Ram Offset 0x180cf5e20
+		Virtual Method Slot: 4
+
+		Parameter 0:
+			Name: context
+			Type: ProjectM.Behaviours.BehaviourTreeExpansionContext
+			Default Value: 
+		Parameter 1:
+			Name: jobData
+			Type: ProjectM.Behaviours.BehaviourTreeJobData
+			Default Value: 
+	Method: Abort:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x00CF5110
+		Ram Offset 0x180cf5d10
+		Virtual Method Slot: 5
+
+		Parameter 0:
+			Name: context
+			Type: ProjectM.Behaviours.BehaviourTreeExpansionContext
+			Default Value: 
+		Parameter 1:
+			Name: jobData
+			Type: ProjectM.Behaviours.BehaviourTreeJobData
+			Default Value: 
+	Method: Exit:
+		Accessibility: Private
+		Return Type: ProjectM.Behaviours.BehaviourTreeResult
+		File Offset 0x00CF51F0
+		Ram Offset 0x180cf5df0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: result
+			Type: ProjectM.Behaviours.BehaviourTreeResult
+			Default Value: 
+		Parameter 1:
+			Name: context
+			Type: ProjectM.Behaviours.BehaviourTreeExpansionContext
+			Default Value: 
+		Parameter 2:
+			Name: jobData
+			Type: ProjectM.Behaviours.BehaviourTreeJobData
+			Default Value: 
+	Method: Cleanup:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x00CF5120
+		Ram Offset 0x180cf5d20
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: context
+			Type: ProjectM.Behaviours.BehaviourTreeExpansionContext
+			Default Value: 
+		Parameter 1:
+			Name: jobData
+			Type: ProjectM.Behaviours.BehaviourTreeJobData
+			Default Value: 

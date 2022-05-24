@@ -1,0 +1,2 @@
+Type: ERRORCALLBACK_INFO
+

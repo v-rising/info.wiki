@@ -1,0 +1,20 @@
+Type: Steamworks.SteamAPICallCompleted_t:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+
+	Field: m_hAsyncCall
+		Type: Steamworks.SteamAPICall_t
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: m_iCallback
+		Type: System.Int32
+		Offset in Defining Type: 0x8
+		Has Default: False
+
+	Field: m_cubParam
+		Type: System.UInt32
+		Offset in Defining Type: 0xC
+		Has Default: False

@@ -1,0 +1,76 @@
+Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason:
+	Base Class: 
+		System.Enum
+
+	Interfaces:
+
+	Field: value__
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Static Field: Invalid
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0
+
+	Static Field: InternalError
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 1
+
+	Static Field: InvalidMessage
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 2
+
+	Static Field: AuthenticationFailed
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 3
+
+	Static Field: NullClient
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 4
+
+	Static Field: HeartbeatTimeout
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 5
+
+	Static Field: ClientViolation
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 6
+
+	Static Field: BackendViolation
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 7
+
+	Static Field: TemporaryCooldown
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 8
+
+	Static Field: TemporaryBanned
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 9
+
+	Static Field: PermanentBanned
+		Type: Epic.OnlineServices.AntiCheatCommon.AntiCheatCommonClientActionReason
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 10

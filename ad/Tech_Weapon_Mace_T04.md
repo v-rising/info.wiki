@@ -1,0 +1,74 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4578589929746622866
+  },
+  "m_Name": "Tech_Weapon_Mace_T04",
+  "NameKey": {
+    "Key": {
+      "_a": 0,
+      "_b": 0,
+      "_c": 0,
+      "_d": 0
+    }
+  },
+  "DescriptionKey": {
+    "Key": {
+      "_a": 0,
+      "_b": 0,
+      "_c": 0,
+      "_d": 0
+    }
+  },
+  "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "OverrideAbilitySource": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "OverrideHUDData": 0,
+  "UnlocksRecipes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8624866275095753813
+    }
+  ],
+  "UnlockBlueprints": [],
+  "UnlockAbilities": [],
+  "UnlockShapeshift": [],
+  "Cost": [
+    {
+      "ItemPrefab": {
+        "_TrashData": 0,
+        "AssetGuid": "9ba3d2933dc31c649b21f26d3108c9a3"
+      },
+      "Amount": 1
+    }
+  ],
+  "SharedCost": [],
+  "TechRequirements": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -969733225763701928
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4919538777798542868
+    }
+  ],
+  "CraftDurationTimer": {
+    "m_FileID": 0,
+    "m_PathID": 7172995411509442220
+  },
+  "NeverShowQuestionmarkResearch": 0,
+  "HudSortingOrder": 0,
+  "TechCateogry": 0,
+  "_Guid": "de65e181bfbfdbf42b12efad05538aba"
+}

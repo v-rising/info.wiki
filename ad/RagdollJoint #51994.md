@@ -1,0 +1,57 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6787758261712202043
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 2,
+    "m_PathID": 5402047338582735005
+  },
+  "m_Name": "",
+  "ConnectedBody": {
+    "m_FileID": 0,
+    "m_PathID": 1640468588891290456
+  },
+  "EnableCollision": 0,
+  "EditPivots": 0,
+  "AutoSetConnected": 0,
+  "PositionLocal": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "PositionInConnectedEntity": {
+    "x": 0.08211517,
+    "y": 0.0056381226,
+    "z": -0.06877041
+  },
+  "EditAxes": 1,
+  "EditLimits": 1,
+  "m_Version": 1,
+  "TwistAxisLocal": {
+    "x": -1.0,
+    "y": 2.5629997E-06,
+    "z": 2.3003668E-07
+  },
+  "TwistAxisInConnectedEntity": {
+    "x": 0.9946841,
+    "y": -0.10297251,
+    "z": -1.5497208E-06
+  },
+  "PerpendicularAxisLocal": {
+    "x": -0.1393866,
+    "y": -0.99023795,
+    "z": 2.2053719E-06
+  },
+  "PerpendicularAxisInConnectedEntity": {
+    "x": 3.695488E-06,
+    "y": 2.592802E-06,
+    "z": 0.9999999
+  },
+  "MaxConeAngle": 48.1,
+  "MinPerpendicularAngle": -10.0,
+  "MaxPerpendicularAngle": 45.0,
+  "MinTwistAngle": -10.0,
+  "MaxTwistAngle": 10.0
+}

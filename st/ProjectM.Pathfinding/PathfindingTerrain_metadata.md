@@ -1,0 +1,185 @@
+Type: ProjectM.Pathfinding.PathfindingTerrain:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+
+	Static Field: SegmentSize
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 40
+
+	Static Field: SegmentsPerChunk
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 8
+
+	Field: AgentSize
+		Type: ProjectM.Pathfinding.PathfindingAgentSize
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: RawTerrainAccessor
+		Type: ProjectM.Pathfinding.PathfindingTerrainDataBuffersReadOnly
+		Offset in Defining Type: 0x8
+		Has Default: False
+
+	Field: TerrainChunks
+		Type: ProjectM.Terrain.TerrainChunkLookup
+		Offset in Defining Type: 0x58
+		Has Default: False
+
+	Field: StartSegment
+		Type: Unity.Mathematics.int2
+		Offset in Defining Type: 0x68
+		Has Default: False
+
+	Field: SegmentCount
+		Type: Unity.Mathematics.int2
+		Offset in Defining Type: 0x70
+		Has Default: False
+
+	Field: Terrain
+		Type: Unity.Collections.NativeArray`1<ProjectM.Pathfinding.TerrainData>
+		Offset in Defining Type: 0x78
+		Has Default: False
+
+	Field: SolverDebugData
+		Type: Unity.Collections.NativeArray`1<ProjectM.Pathfinding.PathRequestSolveDebugBuffer>
+		Offset in Defining Type: 0x88
+		Has Default: False
+
+	Field: FilledSegments
+		Type: Unity.Collections.NativeArray`1<System.Boolean>
+		Offset in Defining Type: 0x98
+		Has Default: False
+
+	Method: TerrainIndexForWorldTile:
+		Accessibility: Public
+		Return Type: System.Int32
+		File Offset 0x03BB91D0
+		Ram Offset 0x183bb9dd0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: worldTile
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: SegmentOutOfBounds:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x03BB9010
+		Ram Offset 0x183bb9c10
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: localSegment
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: SegmentExists:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x03BB8FD0
+		Ram Offset 0x183bb9bd0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: localSegment
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: SegmentIndexFromSegment:
+		Accessibility: Private
+		Return Type: System.Int32
+		File Offset 0x03BB9000
+		Ram Offset 0x183bb9c00
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: localSegment
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: LocalSegmentFromWorldTile:
+		Accessibility: Public
+		Return Type: Unity.Mathematics.int2
+		File Offset 0x03BB8CF0
+		Ram Offset 0x183bb98f0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: worldTile
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: FillSegment:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x03BB89F0
+		Ram Offset 0x183bb95f0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: localSegment
+			Type: Unity.Mathematics.int2
+			Default Value: 
+	Method: Debug:
+		Accessibility: Assembly
+		Return Type: System.Void
+		File Offset 0x03BB89B0
+		Ram Offset 0x183bb95b0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: tileIndex
+			Type: System.Int32
+			Default Value: 
+		Parameter 1:
+			Name: g
+			Type: System.Single
+			Default Value: 
+		Parameter 2:
+			Name: h
+			Type: System.Single
+			Default Value: 
+	Method: SetupSearchArea:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x03BB9080
+		Ram Offset 0x183bb9c80
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: searchBounds
+			Type: ProjectM.BoundsMinMax
+			Default Value: 
+		Parameter 1:
+			Name: pathRequestFilledSegmentElements
+			Type: Unity.Entities.DynamicBuffer`1<ProjectM.Pathfinding.PathRequestFilledSegmentBuffer>
+			Default Value: 
+		Parameter 2:
+			Name: allocator
+			Type: Unity.Collections.Allocator
+			Default Value: 
+		Parameter 3:
+			Name: terrainData
+			Type: Unity.Collections.NativeArray`1<ProjectM.Pathfinding.TerrainData>
+			Default Value: 
+	Method: SegmentDataForBounds:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x03BB8D60
+		Ram Offset 0x183bb9960
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: searchBounds
+			Type: ProjectM.BoundsMinMax
+			Default Value: 
+		Parameter 1:
+			Name: startSegment
+			Type: Unity.Mathematics.int2
+			Default Value: 
+		Parameter 2:
+			Name: segmentCount
+			Type: Unity.Mathematics.int2
+			Default Value: 

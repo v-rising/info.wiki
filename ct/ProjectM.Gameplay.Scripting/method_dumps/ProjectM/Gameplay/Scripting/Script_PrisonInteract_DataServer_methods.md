@@ -1,0 +1,2 @@
+Type: Script_PrisonInteract_DataServer
+

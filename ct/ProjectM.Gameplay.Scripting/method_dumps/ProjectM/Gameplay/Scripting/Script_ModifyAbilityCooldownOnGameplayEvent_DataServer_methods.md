@@ -1,0 +1,2 @@
+Type: Script_ModifyAbilityCooldownOnGameplayEvent_DataServer
+

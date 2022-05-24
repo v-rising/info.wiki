@@ -1,0 +1,153 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4604550448072222312
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 13,
+    "m_PathID": -8201938599018751351
+  },
+  "m_Name": "",
+  "m_Version": 11,
+  "m_ObsoleteShadowResolutionTier": 1,
+  "m_ObsoleteUseShadowQualitySettings": 0,
+  "m_ObsoleteCustomShadowResolution": 512,
+  "m_ObsoleteContactShadows": 0,
+  "m_PointlightHDType": 0,
+  "m_SpotLightShape": 0,
+  "m_AreaLightShape": 0,
+  "m_Intensity": 10000.0,
+  "m_EnableSpotReflector": 1,
+  "m_LuxAtDistance": 1.0,
+  "m_InnerSpotPercent": 0.0,
+  "m_SpotIESCutoffPercent": 100.0,
+  "m_LightDimmer": 1.0,
+  "m_VolumetricDimmer": 1.0,
+  "m_LightUnit": 0,
+  "m_FadeDistance": 10000.0,
+  "m_VolumetricFadeDistance": 37.5,
+  "m_AffectDiffuse": 1,
+  "m_AffectSpecular": 1,
+  "m_NonLightmappedOnly": 0,
+  "m_ShapeWidth": 0.5,
+  "m_ShapeHeight": 0.5,
+  "m_AspectRatio": 1.0,
+  "m_ShapeRadius": 0.2,
+  "m_SoftnessScale": 1.0,
+  "m_UseCustomSpotLightShadowCone": 0,
+  "m_CustomSpotLightShadowCone": 30.0,
+  "m_MaxSmoothness": 0.99,
+  "m_ApplyRangeAttenuation": 1,
+  "m_DisplayAreaLightEmissiveMesh": 0,
+  "m_AreaLightCookie": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IESPoint": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IESSpot": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeForRayTracing": 1,
+  "m_AreaLightShadowCone": 120.0,
+  "m_UseScreenSpaceShadows": 0,
+  "m_InteractsWithSky": 1,
+  "m_AngularDiameter": 0.5,
+  "m_FlareSize": 2.0,
+  "m_FlareTint": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "m_FlareFalloff": 4.0,
+  "m_SurfaceTexture": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_SurfaceTint": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "m_Distance": 1.5E+11,
+  "m_UseRayTracedShadows": 0,
+  "m_NumRayTracingSamples": 4,
+  "m_FilterTracedShadow": 1,
+  "m_FilterSizeTraced": 16,
+  "m_SunLightConeAngle": 0.5,
+  "m_LightShadowRadius": 0.5,
+  "m_SemiTransparentShadow": 0,
+  "m_ColorShadow": 1,
+  "m_DistanceBasedFiltering": 0,
+  "m_EvsmExponent": 15.0,
+  "m_EvsmLightLeakBias": 0.0,
+  "m_EvsmVarianceBias": 1E-05,
+  "m_EvsmBlurPasses": 0,
+  "m_LightlayersMask": 1,
+  "m_LinkShadowLayers": 1,
+  "m_ShadowNearPlane": 0.1,
+  "m_BlockerSampleCount": 24,
+  "m_FilterSampleCount": 16,
+  "m_MinFilterSize": 0.1,
+  "m_KernelSize": 5,
+  "m_LightAngle": 1.0,
+  "m_MaxDepthBias": 0.001,
+  "m_ShadowResolution": {
+    "m_Override": 512,
+    "m_UseOverride": 1,
+    "m_Level": 0
+  },
+  "m_ShadowDimmer": 1.0,
+  "m_VolumetricShadowDimmer": 1.0,
+  "m_ShadowFadeDistance": 10000.0,
+  "m_UseContactShadow": {
+    "m_Override": 0,
+    "m_UseOverride": 1,
+    "m_Level": 0
+  },
+  "m_RayTracedContactShadow": 0,
+  "m_ShadowTint": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "m_PenumbraTint": 0,
+  "m_NormalBias": 0.75,
+  "m_SlopeBias": 0.5,
+  "m_ShadowUpdateMode": 0,
+  "m_AlwaysDrawDynamicShadows": 0,
+  "m_UpdateShadowOnLightMovement": 0,
+  "m_CachedShadowTranslationThreshold": 0.01,
+  "m_CachedShadowAngularThreshold": 0.5,
+  "m_BarnDoorAngle": 90.0,
+  "m_BarnDoorLength": 0.05,
+  "m_preserveCachedShadow": 0,
+  "m_ShadowCascadeRatios": [
+    0.05,
+    0.2,
+    0.3
+  ],
+  "m_ShadowCascadeBorders": [
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ],
+  "m_ShadowAlgorithm": 0,
+  "m_ShadowVariant": 0,
+  "m_ShadowPrecision": 0,
+  "useOldInspector": 0,
+  "useVolumetric": 1,
+  "featuresFoldout": 1,
+  "showAdditionalSettings": 0,
+  "m_AreaLightEmissiveMeshShadowCastingMode": 0,
+  "m_AreaLightEmissiveMeshMotionVectorGenerationMode": 0,
+  "m_AreaLightEmissiveMeshLayer": -1
+}

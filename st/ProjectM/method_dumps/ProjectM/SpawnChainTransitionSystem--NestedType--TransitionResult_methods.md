@@ -1,0 +1,2 @@
+Type: TransitionResult
+

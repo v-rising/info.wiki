@@ -1,0 +1,2 @@
+Type: Script_Buff_PvPProtection_DataShared
+

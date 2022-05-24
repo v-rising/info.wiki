@@ -1,0 +1,2 @@
+Type: Script_BloodKey_SenseCastle_EffectEntry
+

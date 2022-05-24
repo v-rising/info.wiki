@@ -1,0 +1,2 @@
+Type: BloodBuff_Warrior_WeaponLevelBonus_DataShared
+

@@ -1,0 +1,2 @@
+Type: Script_Buff_Werewolf_AttackSpeed_DataServer
+

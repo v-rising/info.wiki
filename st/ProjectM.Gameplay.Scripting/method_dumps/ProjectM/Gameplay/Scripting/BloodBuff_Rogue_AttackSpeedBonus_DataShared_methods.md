@@ -1,0 +1,2 @@
+Type: BloodBuff_Rogue_AttackSpeedBonus_DataShared
+

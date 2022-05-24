@@ -1,0 +1,2 @@
+Type: Script_StealthBush_Environment_Data
+

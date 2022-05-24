@@ -1,0 +1,2 @@
+Type: SpiderCocoonSpawns_DataServer
+

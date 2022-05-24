@@ -1,0 +1,2 @@
+Type: SteamNetConnectionInfo_t
+

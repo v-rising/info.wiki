@@ -1,0 +1,53 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3488092907859722443
+  },
+  "m_Name": "Condition_IsTerrain",
+  "_Guid": "64e8f3ffed728f441917368d3290249c",
+  "Condition": {
+    "RootGroup": {
+      "LogicGate": 0,
+      "SubGroupsIndexes": [],
+      "Conditions": [
+        {
+          "ConditionSource": 6,
+          "ConditionType": 0,
+          "ConditionTarget": 1,
+          "FloatValue": 0.0,
+          "BoolValue": 0,
+          "IntValue": 0,
+          "PrefabReferenceValue": {
+            "_TrashData": 0,
+            "AssetGuid": ""
+          },
+          "DayTimeSpan": {
+            "_TrashData": 0,
+            "AssetGuid": ""
+          },
+          "TechReferenceValue": {
+            "_TrashData": 0,
+            "AssetGuid": ""
+          },
+          "EntityCategoryValue": {
+            "MainCategory": 3,
+            "UnitCategory": 0,
+            "StructureCategory": 0,
+            "MaterialCategory": 0,
+            "ResourceLevel": 0
+          },
+          "WeaponTypeValue": 0,
+          "MaterialCategoryValue": 0,
+          "ItemCategory": 0
+        }
+      ],
+      "SharedConditionals": []
+    },
+    "SubConditionGroups": []
+  }
+}

@@ -1,0 +1,2 @@
+Type: IProcessableSnapshot`2
+

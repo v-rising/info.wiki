@@ -1,0 +1,2 @@
+Type: Script_FollowerStationaryBuff_DataServer
+

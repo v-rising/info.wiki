@@ -1,0 +1,2 @@
+Type: BloodBuff_Worker_100_DataShared
+

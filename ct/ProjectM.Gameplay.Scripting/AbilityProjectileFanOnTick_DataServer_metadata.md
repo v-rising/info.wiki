@@ -1,0 +1,41 @@
+Type: ProjectM.Gameplay.Scripting.AbilityProjectileFanOnTick_DataServer:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		Unity.Entities.IComponentData
+
+	Field: NewProjectileEntity
+		Type: ProjectM.PrefabGUID
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: NewProjectileEntityAlternate
+		Type: ProjectM.PrefabGUID
+		Offset in Defining Type: 0x4
+		Has Default: False
+
+	Field: Angle
+		Type: System.Single
+		Offset in Defining Type: 0x8
+		Has Default: False
+
+	Field: RandomOffset
+		Type: System.Single
+		Offset in Defining Type: 0xC
+		Has Default: False
+
+	Field: IndividualRandom
+		Type: System.Single
+		Offset in Defining Type: 0x10
+		Has Default: False
+
+	Field: Count
+		Type: System.Int32
+		Offset in Defining Type: 0x14
+		Has Default: False
+
+	Field: TickCount
+		Type: System.Int32
+		Offset in Defining Type: 0x18
+		Has Default: False

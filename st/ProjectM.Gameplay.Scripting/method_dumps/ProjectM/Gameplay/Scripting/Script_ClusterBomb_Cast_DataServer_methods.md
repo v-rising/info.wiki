@@ -1,0 +1,2 @@
+Type: Script_ClusterBomb_Cast_DataServer
+

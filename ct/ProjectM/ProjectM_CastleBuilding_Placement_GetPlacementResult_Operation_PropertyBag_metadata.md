@@ -1,0 +1,24 @@
+Type: Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag:
+	Base Class: 
+		Unity.Properties.ContainerPropertyBag`1<ProjectM.CastleBuilding.Placement.GetPlacementResult/Operation>
+
+	Interfaces:
+
+	Nested Types:
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/PlacementOperation_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/CharacterEntity_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/TileModelPrefab_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/NewTranslation_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/NewRotation_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/ExistingEntity_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/SkipNetworkedChildren_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/LogDebug_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/KeepTeamDuringTransform_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_GetPlacementResult_Operation_PropertyBag/PersistanceAllocation_Property
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0204B5C0
+		Ram Offset 0x18204c7c0
+		Virtual Method Slot: 65535

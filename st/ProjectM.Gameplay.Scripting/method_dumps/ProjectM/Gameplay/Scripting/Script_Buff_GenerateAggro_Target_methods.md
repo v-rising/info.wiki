@@ -1,0 +1,2 @@
+Type: Script_Buff_GenerateAggro_Target
+

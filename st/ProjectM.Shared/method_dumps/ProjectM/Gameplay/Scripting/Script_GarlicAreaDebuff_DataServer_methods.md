@@ -1,0 +1,2 @@
+Type: Script_GarlicAreaDebuff_DataServer
+

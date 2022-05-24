@@ -1,0 +1,2 @@
+Type: BloodBuffScript_Rogue_MountDamageBonus
+

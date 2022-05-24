@@ -1,0 +1,2 @@
+Type: BloodBuff_Scholar_SpellLevelBonus_DataShared
+

@@ -1,0 +1,2 @@
+Type: BloodBuff_PrimaryProc_FreeCast_DataShared
+

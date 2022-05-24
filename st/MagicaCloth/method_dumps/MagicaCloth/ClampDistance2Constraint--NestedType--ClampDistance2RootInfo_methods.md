@@ -1,0 +1,2 @@
+Type: ClampDistance2RootInfo
+

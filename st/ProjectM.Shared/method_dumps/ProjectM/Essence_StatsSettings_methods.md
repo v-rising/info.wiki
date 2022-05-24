@@ -1,0 +1,2 @@
+Type: Essence_StatsSettings
+

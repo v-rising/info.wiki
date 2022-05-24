@@ -1,0 +1,2 @@
+Type: Sequence_Editor_VisualEffectParameter
+

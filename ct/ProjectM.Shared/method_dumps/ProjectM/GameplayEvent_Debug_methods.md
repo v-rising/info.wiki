@@ -1,0 +1,2 @@
+Type: GameplayEvent_Debug
+

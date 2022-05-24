@@ -1,0 +1,16 @@
+Type: ProjectM.ReplaceAIEvent:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		Unity.Entities.IComponentData
+
+	Field: OldAIEntity
+		Type: Unity.Entities.Entity
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: NewAIEntity
+		Type: Unity.Entities.Entity
+		Offset in Defining Type: 0x8
+		Has Default: False

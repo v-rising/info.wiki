@@ -1,0 +1,2 @@
+Type: SCTChatOnAggro_Entry
+

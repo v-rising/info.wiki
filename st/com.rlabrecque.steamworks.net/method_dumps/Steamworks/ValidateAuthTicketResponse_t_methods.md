@@ -1,0 +1,2 @@
+Type: ValidateAuthTicketResponse_t
+

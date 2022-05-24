@@ -1,0 +1,2 @@
+Type: BloodBuff_Worker_Gallop_DataShared
+

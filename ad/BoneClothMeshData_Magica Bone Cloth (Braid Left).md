@@ -1,0 +1,72 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 2,
+    "m_PathID": 9076941334991295569
+  },
+  "m_Name": "BoneClothMeshData_Magica Bone Cloth (Braid Left)",
+  "dataHash": 600315649,
+  "dataVersion": 2,
+  "isSkinning": 0,
+  "vertexCount": 13,
+  "vertexInfoList": [
+    268435456,
+    268435457,
+    268435458,
+    268435459,
+    268435460,
+    268435461,
+    268435462,
+    268435463,
+    268435464,
+    268435465,
+    268435466,
+    268435467,
+    268435468
+  ],
+  "vertexWeightList": [],
+  "vertexHashList": [],
+  "uvList": [],
+  "lineCount": 12,
+  "lineList": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    0,
+    4,
+    0,
+    5,
+    5,
+    6,
+    6,
+    7,
+    0,
+    8,
+    0,
+    9,
+    9,
+    10,
+    10,
+    11,
+    0,
+    12
+  ],
+  "triangleCount": 0,
+  "triangleList": [],
+  "boneCount": 0,
+  "vertexToTriangleInfoList": [],
+  "vertexToTriangleIndexList": [],
+  "childDataList": [],
+  "baseScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}

@@ -1,0 +1,2 @@
+Type: BloodBuffScript_Brute_NulifyAndEmpower
+

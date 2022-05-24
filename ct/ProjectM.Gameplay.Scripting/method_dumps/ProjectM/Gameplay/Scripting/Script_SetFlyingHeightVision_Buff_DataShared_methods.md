@@ -1,0 +1,2 @@
+Type: Script_SetFlyingHeightVision_Buff_DataShared
+

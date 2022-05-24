@@ -1,0 +1,253 @@
+Type: Stunlock.Network.Lidgren.LidgrenServer:
+	Base Class: 
+		System.Object
+
+	Interfaces:
+		Stunlock.Network.IServerTransportLayer
+
+	Nested Types:
+		Stunlock.Network.Lidgren.LidgrenServer/NetConnectionLookup
+
+	Field: _NetworkStats
+		Type: Stunlock.Network.Lidgren.ServerNetworkData
+		Offset in Defining Type: 0x10
+		Has Default: False
+
+	Field: _NetServer
+		Type: Lidgren.Network.NetServer
+		Offset in Defining Type: 0x80
+		Has Default: False
+
+	Field: _IncomingMessages
+		Type: System.Collections.Generic.List`1<Lidgren.Network.NetIncomingMessage>
+		Offset in Defining Type: 0x88
+		Has Default: False
+
+	Field: _NetConnectionLookup
+		Type: Stunlock.Network.Lidgren.LidgrenServer/NetConnectionLookup
+		Offset in Defining Type: 0x90
+		Has Default: False
+
+	Field: _Port
+		Type: System.UInt16
+		Offset in Defining Type: 0x98
+		Has Default: False
+
+	Field: _PublicIP
+		Type: System.String
+		Offset in Defining Type: 0xA0
+		Has Default: False
+
+	Field: _ReceiveBuffer
+		Type: Unity.Collections.NativeArray`1<System.Byte>
+		Offset in Defining Type: 0xA8
+		Has Default: False
+
+	Field: <Callbacks>k__BackingField
+		Type: Stunlock.Network.ServerTransportCallbacks
+		Offset in Defining Type: 0xB8
+		Has Default: False
+
+	Method: get_Callbacks:
+		Accessibility: Public
+		Return Type: Stunlock.Network.ServerTransportCallbacks
+		File Offset 0x04576F10
+		Ram Offset 0x184577b10
+		Virtual Method Slot: 16
+
+	Method: set_Callbacks:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04576F60
+		Ram Offset 0x184577b60
+		Virtual Method Slot: 4
+
+		Parameter 0:
+			Name: value
+			Type: Stunlock.Network.ServerTransportCallbacks
+			Default Value: 
+	Method: get_SimulatedLatency:
+		Accessibility: Public
+		Return Type: Stunlock.Network.SimulationData
+		File Offset 0x00E0A610
+		Ram Offset 0x180e0b210
+		Virtual Method Slot: 5
+
+	Method: set_SimulatedLatency:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x000C8930
+		Ram Offset 0x1800c9530
+		Virtual Method Slot: 6
+
+		Parameter 0:
+			Name: value
+			Type: Stunlock.Network.SimulationData
+			Default Value: 
+	Method: get_ConnectionsCount:
+		Accessibility: Public
+		Return Type: System.Int32
+		File Offset 0x04576F30
+		Ram Offset 0x184577b30
+		Virtual Method Slot: 7
+
+	Method: GetNetworkData:
+		Accessibility: Public
+		Return Type: Stunlock.Network.ServerTransportStats
+		File Offset 0x04575DB0
+		Ram Offset 0x1845769b0
+		Virtual Method Slot: 8
+
+	Method: GetConnectAddress:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04575C70
+		Ram Offset 0x184576870
+		Virtual Method Slot: 9
+
+		Parameter 0:
+			Name: primary
+			Type: Stunlock.Network.ConnectAddress
+			Default Value: 
+		Parameter 1:
+			Name: secondary
+			Type: Stunlock.Network.ConnectAddress
+			Default Value: 
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04576BA0
+		Ram Offset 0x1845777a0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: appIdentifier
+			Type: System.String
+			Default Value: 
+		Parameter 1:
+			Name: publicIP
+			Type: System.String
+			Default Value: 
+		Parameter 2:
+			Name: bindAddress
+			Type: System.Net.IPAddress
+			Default Value: 
+		Parameter 3:
+			Name: port
+			Type: System.UInt16
+			Default Value: 
+		Parameter 4:
+			Name: simulationData
+			Type: Stunlock.Network.SimulationData
+			Default Value: 
+	Method: Update:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04576B30
+		Ram Offset 0x184577730
+		Virtual Method Slot: 11
+
+		Parameter 0:
+			Name: timeNow
+			Type: System.Double
+			Default Value: 
+	Method: SendMessage:
+		Accessibility: Public
+		Return Type: Stunlock.Network.StunNetSendResult
+		File Offset 0x04576830
+		Ram Offset 0x184577430
+		Virtual Method Slot: 10
+
+		Parameter 0:
+			Name: connectionId
+			Type: Stunlock.Network.NetConnectionId
+			Default Value: 
+		Parameter 1:
+			Name: netBufferOut
+			Type: Stunlock.Network.NetBufferOut
+			Default Value: 
+		Parameter 2:
+			Name: reliable
+			Type: System.Boolean
+			Default Value: 
+	Method: ReadMessages:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x045764D0
+		Ram Offset 0x1845770d0
+		Virtual Method Slot: 65535
+
+	Method: OnStatusChanged:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x045760A0
+		Ram Offset 0x184576ca0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: message
+			Type: Lidgren.Network.NetIncomingMessage
+			Default Value: 
+	Method: OnDataReceived:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x04575E90
+		Ram Offset 0x184576a90
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: message
+			Type: Lidgren.Network.NetIncomingMessage
+			Default Value: 
+	Method: Shutdown:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04576AB0
+		Ram Offset 0x1845776b0
+		Virtual Method Slot: 12
+
+		Parameter 0:
+			Name: reason
+			Type: Stunlock.Network.ConnectionStatusChangeReason
+			Default Value: 
+	Method: Disconnect:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04575B70
+		Ram Offset 0x184576770
+		Virtual Method Slot: 13
+
+		Parameter 0:
+			Name: netConnectionId
+			Type: Stunlock.Network.NetConnectionId
+			Default Value: 
+		Parameter 1:
+			Name: reason
+			Type: Stunlock.Network.ConnectionStatusChangeReason
+			Default Value: 
+		Parameter 2:
+			Name: extraMessage
+			Type: System.String
+			Default Value: 
+	Method: GetLatency:
+		Accessibility: Public
+		Return Type: System.Single
+		File Offset 0x04575CE0
+		Ram Offset 0x1845768e0
+		Virtual Method Slot: 14
+
+		Parameter 0:
+			Name: netConnectionId
+			Type: Stunlock.Network.NetConnectionId
+			Default Value: 
+	Method: IsConnected:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x04575DC0
+		Ram Offset 0x1845769c0
+		Virtual Method Slot: 15
+
+		Parameter 0:
+			Name: netConnectionId
+			Type: Stunlock.Network.NetConnectionId
+			Default Value: 

@@ -1,0 +1,2 @@
+Type: Script_Blood_CrimsonBeam_DataServer
+

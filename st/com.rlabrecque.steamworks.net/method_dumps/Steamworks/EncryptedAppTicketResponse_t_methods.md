@@ -1,0 +1,2 @@
+Type: EncryptedAppTicketResponse_t
+

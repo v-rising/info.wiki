@@ -1,0 +1,71 @@
+Type: ProtectMessageOptionsInternal
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Epic.OnlineServices.AntiCheatClient.ProtectMessageOptionsInternal
+	System.Void set_Data(System.Byte[] value)
+
+		System.Boolean boolean = Epic.OnlineServices.Helper.TryMarshalSet<System.Byte>()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Epic.OnlineServices.AntiCheatClient.ProtectMessageOptionsInternal
+	System.Void set_OutBufferSizeBytes(System.UInt32 value)
+		this.m_OutBufferSizeBytes = value
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Epic.OnlineServices.AntiCheatClient.ProtectMessageOptionsInternal
+	System.Void Set(Epic.OnlineServices.AntiCheatClient.ProtectMessageOptions other)
+
+		if (other != 0)
+		    System.Byte[] Data = other.<Data>k__BackingField
+
+		    this.Data = Data
+		    System.UInt32 OutBufferSizeBytes = other.<OutBufferSizeBytes>k__BackingField
+		    this.m_OutBufferSizeBytes = OutBufferSizeBytes
+		endif
+        
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Epic.OnlineServices.AntiCheatClient.ProtectMessageOptionsInternal
+	System.Void Set(System.Object other)
+
+		if (other != 0)
+		    //UNKNOWN CLASS OFFSET READ HERE
+		    ulong local2 = 0
+
+		    if (other != 0)
+		          = other.
+
+		        this.set_Data()
+		          = other.
+		        this.m_OutBufferSizeBytes = local2
+		    endif
+            
+		endif
+        
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Epic.OnlineServices.AntiCheatClient.ProtectMessageOptionsInternal
+	System.Void Dispose()
+
+		System.Boolean boolean = Epic.OnlineServices.Helper.TryMarshalDispose()
+		return
+
+

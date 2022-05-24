@@ -1,0 +1,2 @@
+Type: PathfindingTerrainDataElement1
+

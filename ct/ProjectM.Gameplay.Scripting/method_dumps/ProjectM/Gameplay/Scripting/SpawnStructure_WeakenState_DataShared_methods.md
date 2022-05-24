@@ -1,0 +1,2 @@
+Type: SpawnStructure_WeakenState_DataShared
+

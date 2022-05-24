@@ -1,0 +1,2 @@
+Type: BloodBuff_Brute_ArmorLevelBonus_DataShared
+

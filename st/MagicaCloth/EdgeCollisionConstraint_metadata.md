@@ -1,0 +1,145 @@
+Type: MagicaCloth.EdgeCollisionConstraint:
+	Base Class: 
+		MagicaCloth.PhysicsManagerConstraint
+
+	Interfaces:
+
+	Nested Types:
+		MagicaCloth.EdgeCollisionConstraint/EdgeCollisionData
+		MagicaCloth.EdgeCollisionConstraint/GroupData
+		MagicaCloth.EdgeCollisionConstraint/EdgeCollisionCalcJob
+		MagicaCloth.EdgeCollisionConstraint/EdgeCollisionSumJob
+
+	Field: dataList
+		Type: MagicaCloth.FixedChunkNativeArray`1<MagicaCloth.EdgeCollisionConstraint/EdgeCollisionData>
+		Offset in Defining Type: 0x20
+		Has Default: False
+
+	Field: groupIndexList
+		Type: MagicaCloth.FixedChunkNativeArray`1<System.Int16>
+		Offset in Defining Type: 0x28
+		Has Default: False
+
+	Field: refDataList
+		Type: MagicaCloth.FixedChunkNativeArray`1<MagicaCloth.ReferenceDataIndex>
+		Offset in Defining Type: 0x30
+		Has Default: False
+
+	Field: writeBuffer
+		Type: MagicaCloth.FixedChunkNativeArray`1<Unity.Mathematics.float3>
+		Offset in Defining Type: 0x38
+		Has Default: False
+
+	Field: groupList
+		Type: MagicaCloth.FixedNativeList`1<MagicaCloth.EdgeCollisionConstraint/GroupData>
+		Offset in Defining Type: 0x40
+		Has Default: False
+
+	Method: Create:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01FA4440
+		Ram Offset 0x181fa5040
+		Virtual Method Slot: 4
+
+	Method: Release:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01FA45C0
+		Ram Offset 0x181fa51c0
+		Virtual Method Slot: 6
+
+	Method: AddGroup:
+		Accessibility: Public
+		Return Type: System.Int32
+		File Offset 0x01FA3F00
+		Ram Offset 0x181fa4b00
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: teamId
+			Type: System.Int32
+			Default Value: 
+		Parameter 1:
+			Name: active
+			Type: System.Boolean
+			Default Value: 
+		Parameter 2:
+			Name: edgeRadius
+			Type: System.Single
+			Default Value: 
+		Parameter 3:
+			Name: dataArray
+			Type: MagicaCloth.EdgeCollisionConstraint/EdgeCollisionData[]
+			Default Value: 
+		Parameter 4:
+			Name: refDataArray
+			Type: MagicaCloth.ReferenceDataIndex[]
+			Default Value: 
+		Parameter 5:
+			Name: writeBufferCount
+			Type: System.Int32
+			Default Value: 
+	Method: RemoveTeam:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01FA4690
+		Ram Offset 0x181fa5290
+		Virtual Method Slot: 5
+
+		Parameter 0:
+			Name: teamId
+			Type: System.Int32
+			Default Value: 
+	Method: ChangeParam:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01FA4240
+		Ram Offset 0x181fa4e40
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: teamId
+			Type: System.Int32
+			Default Value: 
+		Parameter 1:
+			Name: active
+			Type: System.Boolean
+			Default Value: 
+		Parameter 2:
+			Name: edgeRadius
+			Type: System.Single
+			Default Value: 
+	Method: SolverConstraint:
+		Accessibility: Public
+		Return Type: Unity.Jobs.JobHandle
+		File Offset 0x01FA4920
+		Ram Offset 0x181fa5520
+		Virtual Method Slot: 8
+
+		Parameter 0:
+			Name: runCount
+			Type: System.Int32
+			Default Value: 
+		Parameter 1:
+			Name: dtime
+			Type: System.Single
+			Default Value: 
+		Parameter 2:
+			Name: updatePower
+			Type: System.Single
+			Default Value: 
+		Parameter 3:
+			Name: iteration
+			Type: System.Int32
+			Default Value: 
+		Parameter 4:
+			Name: jobHandle
+			Type: Unity.Jobs.JobHandle
+			Default Value: 
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01A85AC0
+		Ram Offset 0x181a866c0
+		Virtual Method Slot: 65535

@@ -1,0 +1,42 @@
+Type: Stunlock.Fmod.SystemNotInitializedException:
+	Base Class: 
+		System.Exception
+
+	Interfaces:
+
+	Field: Result
+		Type: FMOD.RESULT
+		Offset in Defining Type: 0x88
+		Has Default: False
+
+	Field: Location
+		Type: System.String
+		Offset in Defining Type: 0x90
+		Has Default: False
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04562840
+		Ram Offset 0x184563440
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: result
+			Type: FMOD.RESULT
+			Default Value: 
+		Parameter 1:
+			Name: location
+			Type: System.String
+			Default Value: 
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04562970
+		Ram Offset 0x184563570
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: inner
+			Type: System.Exception
+			Default Value: 

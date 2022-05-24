@@ -1,0 +1,2 @@
+Type: DSP_METERING_INFO
+

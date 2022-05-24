@@ -1,0 +1,75 @@
+Type: StunMetrics.Collections.SafeEnumerator`2:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		System.Collections.Generic.IEnumerator`1<TValue>
+		System.Collections.IEnumerator
+		System.IDisposable
+
+	Field: m_Inner
+		Type: TEnumerator
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: _ReadWriteLock
+		Type: System.Threading.ReaderWriterLockSlim
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x037CFF00
+		Ram Offset 0x1837d1100
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: innerEnumerator
+			Type: TEnumerator
+			Default Value: 
+		Parameter 1:
+			Name: readWriteLock
+			Type: System.Threading.ReaderWriterLockSlim
+			Default Value: 
+	Method: Dispose:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x037CF7F0
+		Ram Offset 0x1837d09f0
+		Virtual Method Slot: 5
+
+	Method: MoveNext:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x037CF830
+		Ram Offset 0x1837d0a30
+		Virtual Method Slot: 6
+
+	Method: System.Collections.IEnumerator.Reset:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x037CFAA0
+		Ram Offset 0x1837d0ca0
+		Virtual Method Slot: 8
+
+	Method: get_Current:
+		Accessibility: Public
+		Return Type: TValue
+		File Offset 0x037D0140
+		Ram Offset 0x1837d1340
+		Virtual Method Slot: 4
+
+	Method: System.Collections.IEnumerator.get_Current:
+		Accessibility: Private
+		Return Type: System.Object
+		File Offset 0x037CFD60
+		Ram Offset 0x1837d0f60
+		Virtual Method Slot: 7
+
+	Method: GetEnumerator:
+		Accessibility: Public
+		Return Type: StunMetrics.Collections.SafeEnumerator`2<TValue, TEnumerator>
+		File Offset 0x01AE5A10
+		Ram Offset 0x181ae6c10
+		Virtual Method Slot: 65535

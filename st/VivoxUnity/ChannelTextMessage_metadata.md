@@ -1,0 +1,193 @@
+Type: VivoxUnity.Private.ChannelTextMessage:
+	Base Class: 
+		System.Object
+
+	Interfaces:
+		VivoxUnity.IChannelTextMessage
+		VivoxUnity.IKeyedItemNotifyPropertyChanged`1<System.String>
+		System.ComponentModel.INotifyPropertyChanged
+
+	Field: PropertyChanged
+		Type: System.ComponentModel.PropertyChangedEventHandler
+		Offset in Defining Type: 0x10
+		Has Default: False
+
+	Field: <Key>k__BackingField
+		Type: System.String
+		Offset in Defining Type: 0x18
+		Has Default: False
+
+	Field: <ReceivedTime>k__BackingField
+		Type: System.DateTime
+		Offset in Defining Type: 0x20
+		Has Default: False
+
+	Field: <Message>k__BackingField
+		Type: System.String
+		Offset in Defining Type: 0x28
+		Has Default: False
+
+	Field: <Language>k__BackingField
+		Type: System.String
+		Offset in Defining Type: 0x30
+		Has Default: False
+
+	Field: <ChannelSession>k__BackingField
+		Type: VivoxUnity.IChannelSession
+		Offset in Defining Type: 0x38
+		Has Default: False
+
+	Field: <Sender>k__BackingField
+		Type: VivoxUnity.AccountId
+		Offset in Defining Type: 0x40
+		Has Default: False
+
+	Field: <FromSelf>k__BackingField
+		Type: System.Boolean
+		Offset in Defining Type: 0x48
+		Has Default: False
+
+	Field: <ApplicationStanzaNamespace>k__BackingField
+		Type: System.String
+		Offset in Defining Type: 0x50
+		Has Default: False
+
+	Field: <ApplicationStanzaBody>k__BackingField
+		Type: System.String
+		Offset in Defining Type: 0x58
+		Has Default: False
+
+	Method: add_PropertyChanged:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0196AE40
+		Ram Offset 0x18196ba40
+		Virtual Method Slot: 5
+
+		Parameter 0:
+			Name: value
+			Type: System.ComponentModel.PropertyChangedEventHandler
+			Default Value: 
+	Method: remove_PropertyChanged:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0196AEE0
+		Ram Offset 0x18196bae0
+		Virtual Method Slot: 6
+
+		Parameter 0:
+			Name: value
+			Type: System.ComponentModel.PropertyChangedEventHandler
+			Default Value: 
+	Method: get_Key:
+		Accessibility: Public
+		Return Type: System.String
+		File Offset 0x00616DD0
+		Ram Offset 0x1806179d0
+		Virtual Method Slot: 4
+
+	Method: set_Key:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x00879290
+		Ram Offset 0x180879e90
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.String
+			Default Value: 
+	Method: set_ReceivedTime:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0195F720
+		Ram Offset 0x181960320
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.DateTime
+			Default Value: 
+	Method: set_Message:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x00879270
+		Ram Offset 0x180879e70
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.String
+			Default Value: 
+	Method: set_Language:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x00879920
+		Ram Offset 0x18087a520
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.String
+			Default Value: 
+	Method: set_ChannelSession:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x00879910
+		Ram Offset 0x18087a510
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: VivoxUnity.IChannelSession
+			Default Value: 
+	Method: set_Sender:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0087E930
+		Ram Offset 0x18087f530
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: VivoxUnity.AccountId
+			Default Value: 
+	Method: set_FromSelf:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x018BF050
+		Ram Offset 0x1818bfc50
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.Boolean
+			Default Value: 
+	Method: set_ApplicationStanzaNamespace:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0087E920
+		Ram Offset 0x18087f520
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.String
+			Default Value: 
+	Method: set_ApplicationStanzaBody:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0087E900
+		Ram Offset 0x18087f500
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: value
+			Type: System.String
+			Default Value: 
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x000C8910
+		Ram Offset 0x1800c9510
+		Virtual Method Slot: 65535

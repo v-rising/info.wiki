@@ -1,0 +1,2 @@
+Type: BuildMenu_TopStructureEntry_Data
+

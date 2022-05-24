@@ -1,0 +1,2 @@
+Type: Script_Gorgon_Venom_Debuff_DataServer
+

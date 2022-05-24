@@ -1,0 +1,2 @@
+Type: AbilitySpawnPrefabOnStartCast_Editor
+

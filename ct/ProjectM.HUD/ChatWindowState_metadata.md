@@ -1,0 +1,34 @@
+Type: ProjectM.UI.ChatWindowState:
+	Base Class: 
+		System.Enum
+
+	Interfaces:
+
+	Field: value__
+		Type: System.Int32
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Static Field: None
+		Type: ProjectM.UI.ChatWindowState
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 0
+
+	Static Field: OpenFocused
+		Type: ProjectM.UI.ChatWindowState
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 1
+
+	Static Field: OpenUnfocused
+		Type: ProjectM.UI.ChatWindowState
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 2
+
+	Static Field: Close
+		Type: ProjectM.UI.ChatWindowState
+		Offset in Defining Type: 0x0
+		Has Default: True
+		Default Value: 3

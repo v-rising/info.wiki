@@ -1,0 +1,2 @@
+Type: Script_Mantrap_Standard_InCombat_Buff_DataServer
+

@@ -1,0 +1,2 @@
+Type: SteamServersDisconnected_t
+

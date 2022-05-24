@@ -1,0 +1,2 @@
+Type: SharedComponentAccessManager`1
+

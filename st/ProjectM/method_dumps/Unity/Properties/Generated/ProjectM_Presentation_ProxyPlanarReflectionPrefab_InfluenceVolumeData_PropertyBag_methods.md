@@ -1,0 +1,67 @@
+Type: ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag
+	System.Void .ctor()
+
+		base..ctor()
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_Shape_Property m_Shape_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_Shape_Property()
+
+		m_Shape_Property..ctor()
+
+		base.AddProperty<UnityEngine.Rendering.HighDefinition.InfluenceShape>(m_Shape_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSize_Property m_BoxSize_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSize_Property()
+
+		m_BoxSize_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxSize_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendDistancePositive_Property m_BoxBlendDistancePositive_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendDistancePositive_Property()
+
+		m_BoxBlendDistancePositive_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxBlendDistancePositive_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendDistanceNegative_Property m_BoxBlendDistanceNegative_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendDistanceNegative_Property()
+
+		m_BoxBlendDistanceNegative_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxBlendDistanceNegative_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendNormalDistancePositive_Property m_BoxBlendNormalDistancePositive_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendNormalDistancePositive_Property()
+
+		m_BoxBlendNormalDistancePositive_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxBlendNormalDistancePositive_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendNormalDistanceNegative_Property m_BoxBlendNormalDistanceNegative_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxBlendNormalDistanceNegative_Property()
+
+		m_BoxBlendNormalDistanceNegative_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxBlendNormalDistanceNegative_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSideFadePositive_Property m_BoxSideFadePositive_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSideFadePositive_Property()
+
+		m_BoxSideFadePositive_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxSideFadePositive_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSideFadeNegative_Property m_BoxSideFadeNegative_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_BoxSideFadeNegative_Property()
+
+		m_BoxSideFadeNegative_Property..ctor()
+
+		base.AddProperty<UnityEngine.Vector3>(m_BoxSideFadeNegative_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereRadius_Property m_SphereRadius_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereRadius_Property()
+
+		m_SphereRadius_Property..ctor()
+
+		base.AddProperty<System.Single>(m_SphereRadius_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereBlendDistance_Property m_SphereBlendDistance_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereBlendDistance_Property()
+
+		m_SphereBlendDistance_Property..ctor()
+
+		base.AddProperty<System.Single>(m_SphereBlendDistance_Property) //(Property`2 property)
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereBlendNormalDistance_Property m_SphereBlendNormalDistance_Property = new Unity.Properties.Generated.ProjectM_Presentation_ProxyPlanarReflectionPrefab_InfluenceVolumeData_PropertyBag/m_SphereBlendNormalDistance_Property()
+
+		m_SphereBlendNormalDistance_Property..ctor()
+
+		base.AddProperty<System.Single>(m_SphereBlendNormalDistance_Property) //(Property`2 property)
+		return
+
+

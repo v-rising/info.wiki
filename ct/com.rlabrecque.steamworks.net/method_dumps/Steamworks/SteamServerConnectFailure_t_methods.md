@@ -1,0 +1,2 @@
+Type: SteamServerConnectFailure_t
+

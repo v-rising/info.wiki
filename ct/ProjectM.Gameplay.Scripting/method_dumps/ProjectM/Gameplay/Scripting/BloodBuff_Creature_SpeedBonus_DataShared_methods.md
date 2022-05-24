@@ -1,0 +1,2 @@
+Type: BloodBuff_Creature_SpeedBonus_DataShared
+

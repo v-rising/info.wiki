@@ -1,0 +1,2 @@
+Type: Script_Spectral_Recharge_DataShared
+

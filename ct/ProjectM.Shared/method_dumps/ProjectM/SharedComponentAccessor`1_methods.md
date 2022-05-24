@@ -1,0 +1,2 @@
+Type: SharedComponentAccessor`1
+

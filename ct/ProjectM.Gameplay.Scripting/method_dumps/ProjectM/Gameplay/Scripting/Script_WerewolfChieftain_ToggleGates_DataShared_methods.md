@@ -1,0 +1,2 @@
+Type: Script_WerewolfChieftain_ToggleGates_DataShared
+

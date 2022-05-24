@@ -1,0 +1,2 @@
+Type: BANK_INFO
+

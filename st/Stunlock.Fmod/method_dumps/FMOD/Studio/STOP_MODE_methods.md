@@ -1,0 +1,2 @@
+Type: STOP_MODE
+

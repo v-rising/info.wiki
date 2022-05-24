@@ -1,0 +1,104 @@
+Type: ProjectM.WorldZoneCollection:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		System.IDisposable
+
+	Field: WorldZoneEntities
+		Type: Unity.Collections.NativeArray`1<Unity.Entities.Entity>
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Field: WorldZoneIds
+		Type: Unity.Collections.NativeArray`1<ProjectM.Terrain.WorldZoneId>
+		Offset in Defining Type: 0x10
+		Has Default: False
+
+	Field: TerrainChunkMetadatas
+		Type: Unity.Collections.NativeArray`1<ProjectM.Terrain.TerrainChunkMetadata>
+		Offset in Defining Type: 0x20
+		Has Default: False
+
+	Method: Create:
+		Accessibility: Public
+		Return Type: ProjectM.WorldZoneCollection
+		File Offset 0x04A728D0
+		Ram Offset 0x184a734d0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: queries
+			Type: ProjectM.WorldZoneCollectionQueries
+			Default Value: 
+	Method: Create:
+		Accessibility: Public
+		Return Type: ProjectM.WorldZoneCollection
+		File Offset 0x04A729A0
+		Ram Offset 0x184a735a0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: system
+			Type: Unity.Entities.ComponentSystemBase
+			Default Value: 
+	Method: Dispose:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x04A72BF0
+		Ram Offset 0x184a737f0
+		Virtual Method Slot: 4
+
+	Method: TryFindZoneForPosition:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x04A72C70
+		Ram Offset 0x184a73870
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: worldPosition
+			Type: Unity.Mathematics.float3
+			Default Value: 
+		Parameter 1:
+			Name: zoneEntity
+			Type: Unity.Entities.Entity
+			Default Value: 
+		Parameter 2:
+			Name: zoneId
+			Type: ProjectM.Terrain.WorldZoneId
+			Default Value: 
+	Method: TryFindZoneForWorldZoneId:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x04A72EA0
+		Ram Offset 0x184a73aa0
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: zoneId
+			Type: ProjectM.Terrain.WorldZoneId
+			Default Value: 
+		Parameter 1:
+			Name: zoneEntity
+			Type: Unity.Entities.Entity
+			Default Value: 
+	Method: TryGetUserZoneData:
+		Accessibility: Public
+		Return Type: System.Boolean
+		File Offset 0x04A72F60
+		Ram Offset 0x184a73b60
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: zoneId
+			Type: ProjectM.Terrain.WorldZoneId
+			Default Value: 
+		Parameter 1:
+			Name: userZoneDatas
+			Type: Unity.Entities.DynamicBuffer`1<ProjectM.UserMapZoneElement>
+			Default Value: 
+		Parameter 2:
+			Name: userZoneData
+			Type: ProjectM.UserMapZoneElement
+			Default Value: 

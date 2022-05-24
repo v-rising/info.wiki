@@ -1,0 +1,2 @@
+Type: BloodBuffScript_Worker_ReducedDurability
+

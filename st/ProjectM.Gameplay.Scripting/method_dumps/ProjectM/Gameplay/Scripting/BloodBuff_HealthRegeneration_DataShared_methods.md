@@ -1,0 +1,2 @@
+Type: BloodBuff_HealthRegeneration_DataShared
+

@@ -1,0 +1,2 @@
+Type: BloodBuff_CriticalStrikeOnNextAttack_DataShared
+

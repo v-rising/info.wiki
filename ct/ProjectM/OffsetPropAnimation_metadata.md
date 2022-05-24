@@ -1,0 +1,19 @@
+Type: OffsetPropAnimation:
+	Base Class: 
+		UnityEngine.MonoBehaviour
+
+	Interfaces:
+
+	Method: Start:
+		Accessibility: Private
+		Return Type: System.Void
+		File Offset 0x03653190
+		Ram Offset 0x183654390
+		Virtual Method Slot: 65535
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01A5DD20
+		Ram Offset 0x181a5ef20
+		Virtual Method Slot: 65535

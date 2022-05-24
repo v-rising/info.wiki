@@ -1,0 +1,2 @@
+Type: ShaderProperty_DitherAlpha
+

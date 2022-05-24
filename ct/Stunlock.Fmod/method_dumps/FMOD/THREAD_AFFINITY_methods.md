@@ -1,0 +1,2 @@
+Type: THREAD_AFFINITY
+

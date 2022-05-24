@@ -1,0 +1,12 @@
+Type: MagicaCloth.IDataHash:
+	Base Class: 
+		
+
+	Interfaces:
+
+	Method: GetDataHash:
+		Accessibility: Public
+		Return Type: System.Int32
+		File Offset 0x00000000
+		Ram Offset 0x00000000
+		Virtual Method Slot: 0

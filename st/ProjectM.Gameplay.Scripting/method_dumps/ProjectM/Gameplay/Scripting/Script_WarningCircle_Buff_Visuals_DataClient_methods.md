@@ -1,0 +1,2 @@
+Type: Script_WarningCircle_Buff_Visuals_DataClient
+

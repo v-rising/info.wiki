@@ -1,0 +1,10 @@
+Type: ProjectM.Terrain.TerrainBlockType:
+	Base Class: 
+		System.Enum
+
+	Interfaces:
+
+	Field: value__
+		Type: System.UInt64
+		Offset in Defining Type: 0x0
+		Has Default: False

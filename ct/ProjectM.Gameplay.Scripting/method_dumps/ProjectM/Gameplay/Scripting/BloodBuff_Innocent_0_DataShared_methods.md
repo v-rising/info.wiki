@@ -1,0 +1,2 @@
+Type: BloodBuff_Innocent_0_DataShared
+

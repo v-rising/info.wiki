@@ -1,0 +1,204 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4817157180296939581
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 3,
+    "m_PathID": -2462307639393402743
+  },
+  "m_Name": "",
+  "m_Navigation": {
+    "m_Mode": 3,
+    "m_WrapAround": 0,
+    "m_SelectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_Transition": 1,
+  "m_Colors": {
+    "m_NormalColor": {
+      "r": 0.36078432,
+      "g": 0.4803922,
+      "b": 0.6,
+      "a": 1.0
+    },
+    "m_HighlightedColor": {
+      "r": 0.6392157,
+      "g": 0.71960783,
+      "b": 0.8,
+      "a": 1.0
+    },
+    "m_PressedColor": {
+      "r": 0.36078432,
+      "g": 0.4803922,
+      "b": 0.6,
+      "a": 1.0
+    },
+    "m_SelectedColor": {
+      "r": 0.6392157,
+      "g": 0.71960783,
+      "b": 0.8,
+      "a": 1.0
+    },
+    "m_DisabledColor": {
+      "r": 0.78431374,
+      "g": 0.78431374,
+      "b": 0.78431374,
+      "a": 0.5019608
+    },
+    "m_ColorMultiplier": 1.0,
+    "m_FadeDuration": 0.1
+  },
+  "m_SpriteState": {
+    "m_HighlightedSprite": {
+      "m_FileID": 3,
+      "m_PathID": 3825708518969733151
+    },
+    "m_PressedSprite": {
+      "m_FileID": 3,
+      "m_PathID": 3217471780015052255
+    },
+    "m_SelectedSprite": {
+      "m_FileID": 3,
+      "m_PathID": -6191316746580518252
+    },
+    "m_DisabledSprite": {
+      "m_FileID": 3,
+      "m_PathID": -5151015042781850791
+    }
+  },
+  "m_AnimationTriggers": {
+    "m_NormalTrigger": "Normal",
+    "m_HighlightedTrigger": "Highlighted",
+    "m_PressedTrigger": "Pressed",
+    "m_SelectedTrigger": "Selected",
+    "m_DisabledTrigger": "Disabled"
+  },
+  "m_Interactable": 1,
+  "m_TargetGraphic": {
+    "m_FileID": 0,
+    "m_PathID": -9111254900137110285
+  },
+  "m_TextViewport": {
+    "m_FileID": 0,
+    "m_PathID": 5481090412025635077
+  },
+  "m_TextComponent": {
+    "m_FileID": 0,
+    "m_PathID": -2381981298520829801
+  },
+  "m_Placeholder": {
+    "m_FileID": 0,
+    "m_PathID": -1540158810368984152
+  },
+  "m_VerticalScrollbar": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_VerticalScrollbarEventHandler": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_LayoutGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_ScrollSensitivity": 1.0,
+  "m_ContentType": 2,
+  "m_InputType": 0,
+  "m_AsteriskChar": 42,
+  "m_KeyboardType": 4,
+  "m_LineType": 0,
+  "m_HideMobileInput": 0,
+  "m_HideSoftKeyboard": 0,
+  "m_CharacterValidation": 2,
+  "m_RegexValue": "",
+  "m_GlobalPointSize": 14.0,
+  "m_CharacterLimit": 0,
+  "m_OnEndEdit": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnSubmit": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnSelect": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnDeselect": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnTextSelection": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnEndTextSelection": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnValueChanged": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_OnTouchScreenKeyboardStatusChanged": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "m_CaretColor": {
+    "r": 0.19607843,
+    "g": 0.19607843,
+    "b": 0.19607843,
+    "a": 1.0
+  },
+  "m_CustomCaretColor": 0,
+  "m_SelectionColor": {
+    "r": 0.8,
+    "g": 0.14745097,
+    "b": 0.27294102,
+    "a": 0.49803922
+  },
+  "m_Text": "0",
+  "m_CaretBlinkRate": 0.85,
+  "m_CaretWidth": 1,
+  "m_ReadOnly": 0,
+  "m_RichText": 0,
+  "m_GlobalFontAsset": {
+    "m_FileID": 1,
+    "m_PathID": -4130600004800662951
+  },
+  "m_OnFocusSelectAll": 1,
+  "m_ResetOnDeActivation": 1,
+  "m_RestoreOriginalTextOnEscape": 1,
+  "m_isRichTextEditingAllowed": 0,
+  "m_LineLimit": 0,
+  "m_InputValidator": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

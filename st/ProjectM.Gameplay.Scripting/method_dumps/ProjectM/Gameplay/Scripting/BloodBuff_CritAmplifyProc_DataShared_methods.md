@@ -1,0 +1,2 @@
+Type: BloodBuff_CritAmplifyProc_DataShared
+

@@ -1,0 +1,22 @@
+Type: ProjectM.Scripting.SelfClient:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+
+	Field: Id
+		Type: Unity.Entities.Entity
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Method: op_Implicit:
+		Accessibility: Public
+		Return Type: Unity.Entities.Entity
+		File Offset 0x00000400
+		Ram Offset 0x180001000
+		Virtual Method Slot: 65535
+
+		Parameter 0:
+			Name: selfClient
+			Type: ProjectM.Scripting.SelfClient
+			Default Value: 

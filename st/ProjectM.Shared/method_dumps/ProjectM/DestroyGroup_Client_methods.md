@@ -1,0 +1,22 @@
+Type: DestroyGroup_Client
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.DestroyGroup_Client
+	System.Void .ctor()
+
+		base..ctor()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.DestroyGroup_Client
+	System.Void OnCreateForCompiler()
+
+		base..ctor()
+		return
+
+

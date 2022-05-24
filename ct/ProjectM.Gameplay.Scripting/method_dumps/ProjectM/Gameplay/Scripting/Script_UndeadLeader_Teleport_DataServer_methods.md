@@ -1,0 +1,2 @@
+Type: Script_UndeadLeader_Teleport_DataServer
+

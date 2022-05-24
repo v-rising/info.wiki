@@ -1,0 +1,2 @@
+Type: BloodBuff_Warrior_PhysicalBonus_DataShared
+

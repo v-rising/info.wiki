@@ -1,0 +1,35 @@
+Type: ProjectM.Network.VivoxClientEvent:
+	Base Class: 
+		System.ValueType
+
+	Interfaces:
+		ProjectM.Network.INetworkEventData
+		Unity.Entities.IComponentData
+
+	Field: Type
+		Type: ProjectM.VivoxRequestType
+		Offset in Defining Type: 0x0
+		Has Default: False
+
+	Method: Serialize:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01B176A0
+		Ram Offset 0x181b188a0
+		Virtual Method Slot: 4
+
+		Parameter 0:
+			Name: netBuffer
+			Type: Stunlock.Network.NetBufferOut
+			Default Value: 
+	Method: Deserialize:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x01B17670
+		Ram Offset 0x181b18870
+		Virtual Method Slot: 5
+
+		Parameter 0:
+			Name: netBuffer
+			Type: Stunlock.Network.NetBufferIn
+			Default Value: 

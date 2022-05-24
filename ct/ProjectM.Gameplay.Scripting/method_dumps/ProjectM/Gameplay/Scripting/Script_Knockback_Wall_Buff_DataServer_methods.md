@@ -1,0 +1,2 @@
+Type: Script_Knockback_Wall_Buff_DataServer
+

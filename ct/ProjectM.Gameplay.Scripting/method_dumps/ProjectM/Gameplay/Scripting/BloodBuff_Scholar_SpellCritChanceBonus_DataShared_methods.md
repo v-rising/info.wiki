@@ -1,0 +1,2 @@
+Type: BloodBuff_Scholar_SpellCritChanceBonus_DataShared
+

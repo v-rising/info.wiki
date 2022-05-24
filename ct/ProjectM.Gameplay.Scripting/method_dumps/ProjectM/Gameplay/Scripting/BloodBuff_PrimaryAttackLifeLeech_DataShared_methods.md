@@ -1,0 +1,2 @@
+Type: BloodBuff_PrimaryAttackLifeLeech_DataShared
+

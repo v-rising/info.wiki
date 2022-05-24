@@ -1,0 +1,2 @@
+Type: Script_Buff_SetBuffTargetPositionToOwner_DataServer
+

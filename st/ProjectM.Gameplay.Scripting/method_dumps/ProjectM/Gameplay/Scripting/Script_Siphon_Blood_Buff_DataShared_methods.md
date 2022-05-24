@@ -1,0 +1,2 @@
+Type: Script_Siphon_Blood_Buff_DataShared
+

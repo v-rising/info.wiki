@@ -1,0 +1,2 @@
+Type: GetAuthSessionTicketResponse_t
+

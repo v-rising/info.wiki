@@ -1,0 +1,2 @@
+Type: EquipmentSetElements_Editor
+

@@ -1,0 +1,2 @@
+Type: Script_DamageZone_SingleTarget_HitConditions
+

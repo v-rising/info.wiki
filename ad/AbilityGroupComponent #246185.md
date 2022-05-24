@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -712158480329457580
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7864052202181749634
+  },
+  "m_Name": "",
+  "AbilityCastConditions": [],
+  "Name": {
+    "Key": {
+      "_a": -1841799173,
+      "_b": 1884157187,
+      "_c": 1416330894,
+      "_d": 23272521
+    }
+  },
+  "Description": {
+    "LocalizationKey": {
+      "Key": {
+        "_a": 0,
+        "_b": 0,
+        "_c": 0,
+        "_d": 0
+      }
+    },
+    "KeyResources": []
+  },
+  "Icon": {
+    "m_FileID": 0,
+    "m_PathID": -4367569970659466504
+  },
+  "AbilitySlots": {
+    "array": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    ]
+  },
+  "AbilitySlotPrefabs": {
+    "array": [
+      {
+        "_TrashData": 0,
+        "AssetGuid": "d77d564ee65070a47b4492c124f7a9fc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+Type: IMapData`1
+

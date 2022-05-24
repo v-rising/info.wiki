@@ -1,0 +1,2 @@
+Type: Script_DestroyBuffOnNoAbilityCharges_Server
+

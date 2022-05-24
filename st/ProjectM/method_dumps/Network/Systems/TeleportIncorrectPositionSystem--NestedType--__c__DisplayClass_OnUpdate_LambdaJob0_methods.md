@@ -1,0 +1,225 @@
+Type: <>c__DisplayClass_OnUpdate_LambdaJob0
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void OriginalLambdaBody(Unity.Entities.Entity entity, Unity.Transforms.Translation& translation)
+		ulong local3 = 0
+		  = translation.
+
+		if ("Player: {0}:{1} ({2} ({3})) got outside of map. Teleporting to the closest start waypoint." <= 0x7F800000)
+
+		    if (local8 == 0)
+
+		        if (local5 <= 0x7F800000)
+		              = translation.
+
+		            if (local5 == 0x7F800000)
+		            else
+		                ulong local9 = 0
+		            endif
+                    
+
+		            if (local5 != 0x7F800000)
+                        goto INSN_1847D1B9D
+                    endif
+
+		            INSN_1847D1B9D:
+		            ulong local10 = 0
+
+		            if (local5 != 0x7F800000)
+                        goto INSN_1847D1BB0
+                    endif
+
+		            INSN_1847D1BB0:
+		            ulong local11 = 0
+
+		            if (local11 != 0)
+                        goto INSN_1847D1BF5
+                    endif
+
+		            if (local10 != 0)
+                        goto INSN_1847D1BF5
+                    endif
+
+		            if (local9 != 0)
+                        goto INSN_1847D1BF5
+                    endif
+		              = translation.
+
+		            if (local3 == 0)
+                        goto INSN_1847D1F81
+                    endif
+		        endif
+                
+
+		        System.Boolean boolean = EntityManagerExtensions.TryGetComponentData<ProjectM.ControlledBy>()
+
+		        System.Boolean boolean2 = EntityManagerExtensions.TryGetComponentData<ProjectM.Network.User>()
+		        System.Object[] local14 = new System.Object[4]
+
+		        if (local14 == 0)
+                    goto INSN_1847D1C7C
+                endif
+
+		        if (local14 == 0)
+                    goto INSN_1847D1FAF
+                endif
+
+		        INSN_1847D1C7C:
+		        local14[0] = local14
+
+		        if (entity == 0)
+                    goto INSN_1847D1CD1
+                endif
+
+		        if (entity == 0)
+                    goto INSN_1847D1FCF
+                endif
+
+		        INSN_1847D1CD1:
+		        local14[1] = entity
+
+		        if (entity == 0)
+                    goto INSN_1847D1D3D
+                endif
+
+		        if (entity == 0)
+                    goto INSN_1847D1FEF
+                endif
+
+		        INSN_1847D1D3D:
+		        local14[2] = entity
+
+		        if (entity == 0)
+                    goto INSN_1847D1D8E
+                endif
+
+		        if (entity == 0)
+                    goto INSN_1847D200F
+                endif
+
+		        INSN_1847D1D8E:
+		        local14[3] = entity
+
+		        System.String string = System.String.Format("Player: {0}:{1} ({2} ({3})) got outside of map. Teleporting to the closest start waypoint.", local14) //(String format, Object[] args)
+
+		        UnityEngine.Debug.LogError(string) //(Object message)
+		          = translation.
+		          = .
+		          = translation.
+		          = .
+
+		        if (local5 > local5)
+                    goto INSN_1847D1F00
+                endif
+		          = .
+
+		        INSN_1847D1F00:
+		          = .
+
+		        this.SetComponentData<Unity.Transforms.Translation>()
+
+		        this.SetComponentData<ProjectM.LastTranslation>()
+
+		        INSN_1847D1F81:
+		        return
+		        throw new System.IndexOutOfRangeException()
+
+		        INSN_1847D1FAF:
+
+		        INSN_1847D1FCF:
+
+		        INSN_1847D1FEF:
+
+		        INSN_1847D200F:
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void ReadFromDisplayClass(Network.Systems.TeleportIncorrectPositionSystem/<>c__DisplayClass2_0& displayClass)
+		this.entityManager = constant1
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void WriteToDisplayClass(Network.Systems.TeleportIncorrectPositionSystem/<>c__DisplayClass2_0& displayClass)
+		displayClass.entityManager = constant1
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void Execute(Unity.Entities.ArchetypeChunk chunk, System.Int32 chunkIndex, System.Int32 firstEntityIndex)
+		ulong local4 = 0
+		firstEntityIndex = chunkIndex
+
+		Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0/LambdaParameterValueProviders/Runtimes runtimes = .PrepareToExecuteOnEntitiesInMethod()
+		this._runtimes = local4
+
+		this.IterateEntities()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void IterateEntities(Unity.Entities.ArchetypeChunk& chunk, Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0/LambdaParameterValueProviders/Runtimes& runtimes)
+
+		System.Int32 count = chunk.Count
+		ulong local5 = 0
+
+		if (count > 0)
+
+		    Unity.Entities.Entity entity = runtimes.For(local5) //(Int32 i)
+
+		    Unity.Transforms.Translation translation = .For(local5) //(Int32 i)
+		    local5 += 1
+		endif
+        
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void ScheduleTimeInitialize(Network.Systems.TeleportIncorrectPositionSystem componentSystem, Network.Systems.TeleportIncorrectPositionSystem/<>c__DisplayClass2_0& displayClass)
+
+		.ScheduleTimeInitialize(componentSystem) //(TeleportIncorrectPositionSystem componentSystem)
+
+		this.ReadFromDisplayClass(displayClass) //(<>c__DisplayClass2_0& displayClass)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	static System.Void RunWithoutJobSystem(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0/Network.Systems.RunWithoutJobSystem_000001F5$BurstDirectCall.Invoke(archetypeChunkIterator, jobData) //(ArchetypeChunkIterator* archetypeChunkIterator, Void* jobData)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0
+	static System.Void RunWithoutJobSystem$BurstManaged(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0 <>c__DisplayClass_OnUpdate_LambdaJob0 = Unity.Collections.LowLevel.Unsafe.UnsafeUtility.AsRef<Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0>(jobData) //(Void* ptr)
+
+		Unity.Entities.JobChunkExtensions.RunWithoutJobs<Network.Systems.TeleportIncorrectPositionSystem/Network.Systems.<>c__DisplayClass_OnUpdate_LambdaJob0>()
+		return
+
+

@@ -1,0 +1,25 @@
+Type: Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag:
+	Base Class: 
+		Unity.Properties.ContainerPropertyBag`1<ProjectM.CastleBuilding.Placement.PlacementResult>
+
+	Interfaces:
+
+	Nested Types:
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/HasResult_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/PlacementOperation_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/UserTeam_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/KeepTeamDuringTransform_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToCreate_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToMove_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToBlock_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/BlockReasonsPerBlockedTileModel_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToDestroy_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToAttach_Property
+		Unity.Properties.Generated.ProjectM_CastleBuilding_Placement_PlacementResult_PropertyBag/TileModelsToDetach_Property
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0204B8A0
+		Ram Offset 0x18204caa0
+		Virtual Method Slot: 65535

@@ -1,0 +1,131 @@
+Type: <>c__DisplayClass_FindTravellingEntities_TravelBuff
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void OriginalLambdaBody(ProjectM.Buff& buff, ProjectM.TravelBuff& travelBuff)
+
+		System.Boolean boolean = this.HasComponent()
+
+		if (boolean != False)
+
+		    ProjectM.ControlledBy item = this.Item
+
+		    System.Boolean boolean2 = .HasComponent()
+
+		    if (boolean2 != False)
+		        System.Single single = travelBuff.EndPosition.z
+
+		        .set_Item()
+		    endif
+            
+		    return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void ReadFromDisplayClass(ProjectM.Terrain.WorldLoadingManagerSystem/<>c__DisplayClass17_0& displayClass)
+		  = displayClass.
+		this.controlledBy = constant1
+		Unity.Entities.ComponentDataFromEntity`1<ProjectM.Network.User> user = displayClass.user
+		this. = 
+		Unity.Entities.LookupCache m_Cache = displayClass.user.m_Cache
+		this.user = user
+		Unity.Collections.NativeHashMap`2<Unity.Entities.Entity,Unity.Mathematics.float3> travellers = displayClass.travellers
+		this.user.m_Cache = m_Cache
+		this.travellers = travellers
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void WriteToDisplayClass(ProjectM.Terrain.WorldLoadingManagerSystem/<>c__DisplayClass17_0& displayClass)
+		  = this.
+		displayClass.controlledBy = constant1
+		Unity.Entities.ComponentDataFromEntity`1<ProjectM.Network.User> user = this.user
+		displayClass. = 
+		Unity.Entities.LookupCache m_Cache = this.user.m_Cache
+		displayClass.user = user
+		Unity.Collections.NativeHashMap`2<Unity.Entities.Entity,Unity.Mathematics.float3> travellers = this.travellers
+		displayClass.user.m_Cache = m_Cache
+		displayClass.travellers = travellers
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void Execute(Unity.Entities.ArchetypeChunk chunk, System.Int32 chunkIndex, System.Int32 firstEntityIndex)
+		ulong local4 = 0
+
+		Unity.Entities.CodeGeneratedJobForEach.LambdaParameterValueProvider_IComponentData`1/Runtime<T> runtime = .PrepareToExecuteOnEntitiesIn(chunk) //(ArchetypeChunk& chunk)
+
+		Unity.Entities.CodeGeneratedJobForEach.LambdaParameterValueProvider_IComponentData`1/Runtime<T> runtime2 = .PrepareToExecuteOnEntitiesIn(chunk) //(ArchetypeChunk& chunk)
+		this._runtimes = runtime
+
+		this.IterateEntities()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void IterateEntities(Unity.Entities.ArchetypeChunk& chunk, ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff/LambdaParameterValueProviders/Runtimes& runtimes)
+
+		System.Int32 count = chunk.Count
+		ulong local5 = 0
+
+		if (count > 0)
+
+		    ProjectM.Buff buff = runtimes.For(local5) //(Int32 i)
+
+		    ProjectM.TravelBuff travelBuff = .For(local5) //(Int32 i)
+		    local5 += 1
+		endif
+        
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	System.Void ScheduleTimeInitialize(ProjectM.Terrain.WorldLoadingManagerSystem componentSystem, ProjectM.Terrain.WorldLoadingManagerSystem/<>c__DisplayClass17_0& displayClass)
+
+		.ScheduleTimeInitialize(componentSystem, True) //(ComponentSystemBase jobComponentSystem, Boolean isReadOnly)
+
+		.ScheduleTimeInitialize(componentSystem, True) //(ComponentSystemBase jobComponentSystem, Boolean isReadOnly)
+
+		this.ReadFromDisplayClass(displayClass) //(<>c__DisplayClass17_0& displayClass)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	static System.Void RunWithoutJobSystem(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff/ProjectM.Terrain.RunWithoutJobSystem_000003D7$BurstDirectCall.Invoke(archetypeChunkIterator, jobData) //(ArchetypeChunkIterator* archetypeChunkIterator, Void* jobData)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff
+	static System.Void RunWithoutJobSystem$BurstManaged(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff <>c__DisplayClass_FindTravellingEntities_TravelBuff = Unity.Collections.LowLevel.Unsafe.UnsafeUtility.AsRef<ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff>(jobData) //(Void* ptr)
+
+		Unity.Entities.JobChunkExtensions.RunWithoutJobs<ProjectM.Terrain.WorldLoadingManagerSystem/ProjectM.Terrain.<>c__DisplayClass_FindTravellingEntities_TravelBuff>()
+		return
+
+

@@ -1,0 +1,26 @@
+Type: Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag:
+	Base Class: 
+		Unity.Properties.ContainerPropertyBag`1<ProjectM.Presentation.ProxyLightPrefab>
+
+	Interfaces:
+
+	Nested Types:
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/color_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/range_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/intensity_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/type_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/cookie_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/spotLightShape_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/shapeRadius_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/spotAngle_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/innerSpotPercent_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/aspectRatio_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/shapeWidth_Property
+		Unity.Properties.Generated.ProjectM_Presentation_ProxyLightPrefab_PropertyBag/shapeHeight_Property
+
+	Method: .ctor:
+		Accessibility: Public
+		Return Type: System.Void
+		File Offset 0x0482A750
+		Ram Offset 0x18482b350
+		Virtual Method Slot: 65535

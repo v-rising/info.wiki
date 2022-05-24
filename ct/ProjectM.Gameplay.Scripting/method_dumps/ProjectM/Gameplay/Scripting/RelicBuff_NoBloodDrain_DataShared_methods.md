@@ -1,0 +1,2 @@
+Type: RelicBuff_NoBloodDrain_DataShared
+

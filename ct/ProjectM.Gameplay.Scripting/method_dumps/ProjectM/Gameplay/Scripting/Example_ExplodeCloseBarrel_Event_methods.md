@@ -1,0 +1,2 @@
+Type: Example_ExplodeCloseBarrel_Event
+

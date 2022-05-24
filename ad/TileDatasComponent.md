@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 471783692675058583
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1759437037125060472
+  },
+  "m_Name": "",
+  "CanMoveAfterSpawn": 1,
+  "TileDatas": [
+    {
+      "Tiles": [
+        {
+          "x": -1,
+          "y": -1
+        },
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "Brush": {
+        "m_FileID": 0,
+        "m_PathID": 7739575662964557539
+      }
+    }
+  ],
+  "TileModelLayer": 2,
+  "PivotType": 0,
+  "CustomPivotPoint": {
+    "x": 0.0,
+    "y": 0.0
+  }
+}

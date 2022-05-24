@@ -1,0 +1,2 @@
+Type: Script_ProjectileSpread_Channel_Data
+

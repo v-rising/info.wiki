@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6255308246153725480
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 6,
+    "m_PathID": 4137094612091224653
+  },
+  "m_Name": "",
+  "Type": 0,
+  "SyncTo": 1,
+  "AlwaysNetworked": 1,
+  "DisableWhenNoPlayersInRange": 1,
+  "TimeoutAfter": 0.0,
+  "BasePriority": -1.0,
+  "SyncRate": -1.0,
+  "SyncedTypes": []
+}

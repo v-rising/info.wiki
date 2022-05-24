@@ -1,0 +1,2 @@
+Type: BloodBuff_Warrior_DamageReduction_DataShared
+

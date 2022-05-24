@@ -1,0 +1,2 @@
+Type: Script_CreateGameplayEventOnHitDetection_DataServer
+

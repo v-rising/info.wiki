@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7320167988988504865
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5300913439428966207
+  },
+  "m_Name": "",
+  "Types": {
+    "BasicFlags": 2,
+    "ObjectFlags": 0,
+    "TerrainFlags": 0,
+    "FloorFlags": 73014444032,
+    "UnitFlags": 0,
+    "WallFlags": 0,
+    "EntranceFlags": 0,
+    "LiquidFlags": 0,
+    "MustMatchAll": 0
+  },
+  "Requirements": {
+    "BasicFlags": 0,
+    "ObjectFlags": 0,
+    "TerrainFlags": 1,
+    "FloorFlags": 0,
+    "UnitFlags": 0,
+    "WallFlags": 0,
+    "EntranceFlags": 0,
+    "LiquidFlags": 0,
+    "MustMatchAll": 0
+  },
+  "Restrictions": {
+    "BasicFlags": 4329177088,
+    "ObjectFlags": 160,
+    "TerrainFlags": 0,
+    "FloorFlags": 16384,
+    "UnitFlags": 0,
+    "WallFlags": 112,
+    "EntranceFlags": 32,
+    "LiquidFlags": 0,
+    "MustMatchAll": 0
+  },
+  "Replaces": {
+    "BasicFlags": 2,
+    "ObjectFlags": 0,
+    "TerrainFlags": 0,
+    "FloorFlags": 0,
+    "UnitFlags": 0,
+    "WallFlags": 0,
+    "EntranceFlags": 0,
+    "LiquidFlags": 0,
+    "MustMatchAll": 0
+  },
+  "AttachesTo": {
+    "BasicFlags": 50444,
+    "ObjectFlags": 0,
+    "TerrainFlags": 0,
+    "FloorFlags": 0,
+    "UnitFlags": 0,
+    "WallFlags": 0,
+    "EntranceFlags": 0,
+    "LiquidFlags": 0,
+    "MustMatchAll": 0
+  }
+}

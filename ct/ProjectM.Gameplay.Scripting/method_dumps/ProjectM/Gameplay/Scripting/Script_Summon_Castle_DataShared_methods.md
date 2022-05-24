@@ -1,0 +1,2 @@
+Type: Script_Summon_Castle_DataShared
+

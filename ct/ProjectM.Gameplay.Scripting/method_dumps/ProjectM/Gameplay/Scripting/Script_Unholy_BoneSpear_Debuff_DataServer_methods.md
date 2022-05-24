@@ -1,0 +1,2 @@
+Type: Script_Unholy_BoneSpear_Debuff_DataServer
+

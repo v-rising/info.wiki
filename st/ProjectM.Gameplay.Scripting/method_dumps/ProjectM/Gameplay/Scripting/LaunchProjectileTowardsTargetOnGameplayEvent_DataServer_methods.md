@@ -1,0 +1,2 @@
+Type: LaunchProjectileTowardsTargetOnGameplayEvent_DataServer
+

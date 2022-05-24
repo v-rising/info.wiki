@@ -1,0 +1,2 @@
+Type: RevealedMap_Client
+

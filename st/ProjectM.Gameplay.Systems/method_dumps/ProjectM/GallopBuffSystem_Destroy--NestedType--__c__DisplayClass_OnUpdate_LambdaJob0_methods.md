@@ -1,0 +1,90 @@
+Type: <>c__DisplayClass_OnUpdate_LambdaJob0
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void OriginalLambdaBody(ProjectM.Buff& buff)
+
+		T item = .Item
+		  = .
+		  = .
+		  = .
+		  = .
+		  = .
+		  = .
+
+		this.set_Item()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void Execute(Unity.Entities.ArchetypeChunk chunk, System.Int32 chunkIndex, System.Int32 firstEntityIndex)
+		ulong local4 = 0
+
+		ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0/LambdaParameterValueProviders/Runtimes runtimes = .PrepareToExecuteOnEntitiesInMethod(chunk, chunkIndex, firstEntityIndex) //(ArchetypeChunk& p0, Int32 p1, Int32 p2)
+		this._runtimes = runtimes
+
+		this.IterateEntities(chunk, runtimes) //(ArchetypeChunk& chunk, Runtimes& runtimes)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void IterateEntities(Unity.Entities.ArchetypeChunk& chunk, ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0/LambdaParameterValueProviders/Runtimes& runtimes)
+
+		System.Int32 count = chunk.Count
+		ulong local5 = 0
+
+		if (count > 0)
+
+		    ProjectM.Buff buff = runtimes.For(local5) //(Int32 i)
+		    local5 += 1
+		endif
+        
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	System.Void ScheduleTimeInitialize(ProjectM.GallopBuffSystem_Destroy componentSystem)
+
+		.ScheduleTimeInitialize(componentSystem) //(GallopBuffSystem_Destroy componentSystem)
+
+		Unity.Entities.ComponentDataFromEntity`1<ProjectM.Mounter> componentDataFromEntity = .GetComponentDataFromEntity<ProjectM.Mounter>()
+		Unity.Entities.LookupCache m_Cache = componentDataFromEntity.m_Cache
+		this._ComponentDataFromEntity_Mounter_0 = constant9
+		this. = m_Cache
+		return
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	static System.Void RunWithoutJobSystem(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0/ProjectM.RunWithoutJobSystem_00000785$BurstDirectCall.Invoke(archetypeChunkIterator, jobData) //(ArchetypeChunkIterator* archetypeChunkIterator, Void* jobData)
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0
+	static System.Void RunWithoutJobSystem$BurstManaged(Unity.Entities.ArchetypeChunkIterator* archetypeChunkIterator, System.Void* jobData)
+
+		ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0 <>c__DisplayClass_OnUpdate_LambdaJob0 = Unity.Collections.LowLevel.Unsafe.UnsafeUtility.AsRef<ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0>(jobData) //(Void* ptr)
+
+		Unity.Entities.JobChunkExtensions.RunWithoutJobs<ProjectM.GallopBuffSystem_Destroy/ProjectM.<>c__DisplayClass_OnUpdate_LambdaJob0>()
+		return
+
+

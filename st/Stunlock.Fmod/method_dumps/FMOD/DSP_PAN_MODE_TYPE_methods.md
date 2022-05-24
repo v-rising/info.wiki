@@ -1,0 +1,2 @@
+Type: DSP_PAN_MODE_TYPE
+

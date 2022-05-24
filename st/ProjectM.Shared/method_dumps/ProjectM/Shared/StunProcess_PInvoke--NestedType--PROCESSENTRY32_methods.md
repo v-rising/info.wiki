@@ -1,0 +1,2 @@
+Type: PROCESSENTRY32
+

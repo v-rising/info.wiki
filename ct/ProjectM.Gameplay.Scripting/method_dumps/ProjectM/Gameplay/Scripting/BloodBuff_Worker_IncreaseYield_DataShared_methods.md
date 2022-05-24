@@ -1,0 +1,2 @@
+Type: BloodBuff_Worker_IncreaseYield_DataShared
+

@@ -1,0 +1,155 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7588374702451698998
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 2,
+    "m_PathID": -1363996372937100287
+  },
+  "m_Name": "",
+  "Data": {
+    "GameObjects": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 6365757249358542220
+      }
+    ],
+    "Timeline": {
+      "Clips": [
+        {
+          "GUID": [
+            215,
+            217,
+            29,
+            160,
+            204,
+            18,
+            204,
+            79,
+            188,
+            96,
+            184,
+            39,
+            229,
+            37,
+            116,
+            2
+          ],
+          "Name": "New Clip",
+          "Start": 0.0,
+          "Duration": 1.0,
+          "Curve": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "EasingCurve": 1
+        }
+      ],
+      "_Owner": {
+        "m_FileID": 0,
+        "m_PathID": -1296630053062557314
+      }
+    },
+    "Bindings": [
+      {
+        "ClipGUID": [
+          215,
+          217,
+          29,
+          160,
+          204,
+          18,
+          204,
+          79,
+          188,
+          96,
+          184,
+          39,
+          229,
+          37,
+          116,
+          2
+        ],
+        "Start": {
+          "Position": {
+            "x": -51.0,
+            "y": 10.6
+          },
+          "Rotation": 0.0,
+          "Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "Alpha": 0.0,
+          "Scale": {
+            "x": 0.2,
+            "y": 0.2
+          },
+          "FillAmount": 1.0,
+          "Size": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        "End": {
+          "Position": {
+            "x": -51.0,
+            "y": 10.6
+          },
+          "Rotation": 0.0,
+          "Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "Alpha": 1.0,
+          "Scale": {
+            "x": 0.4,
+            "y": 0.4
+          },
+          "FillAmount": 1.0,
+          "Size": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        "Current": {
+          "Position": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "Rotation": 0.0,
+          "Color": {
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0,
+            "a": 0.0
+          },
+          "Alpha": 1.0,
+          "Scale": {
+            "x": 0.4,
+            "y": 0.4
+          },
+          "FillAmount": 0.0,
+          "Size": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        "Mask": 112
+      }
+    ],
+    "Owner": {
+      "m_FileID": 0,
+      "m_PathID": -1296630053062557314
+    }
+  },
+  "PlaybackType": 0,
+  "Duration": 0.25,
+  "PlayOnEnable": 0
+}

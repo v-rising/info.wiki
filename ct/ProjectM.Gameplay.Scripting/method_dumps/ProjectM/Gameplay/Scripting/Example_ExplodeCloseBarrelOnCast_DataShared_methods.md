@@ -1,0 +1,2 @@
+Type: Example_ExplodeCloseBarrelOnCast_DataShared
+

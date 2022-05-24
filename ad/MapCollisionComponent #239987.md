@@ -1,0 +1,14 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5982347994336657054
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1543002441915254833
+  },
+  "m_Name": "",
+  "Radius": 0.4,
+  "CollidesAgainstMapFlags": 3
+}

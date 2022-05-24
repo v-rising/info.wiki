@@ -1,0 +1,178 @@
+Type: Server
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Gameplay.Scripting.Script_BloodBuff_SunResistance/Server
+	static System.Void Spawn(ProjectM.Scripting.ServerGameManager& game, ProjectM.Scripting.SelfServer& self)
+
+		ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared component = .GetComponent<ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared>()
+
+		Unity.Entities.Entity owner = game.GetOwner()
+
+		ProjectM.Blood component2 = game.GetComponent<ProjectM.Blood>()
+
+		System.Single lerpedValue = ProjectM.Gameplay.Scripting.Script_BloodBuff_Base.GetLerpedValue()
+		System.Single local10 = lerpedValue * 1.3
+		System.Int64 local11 = 3
+		System.Single quality = component2.Quality
+		game. = constant16
+		  = component2.
+		game. = quality
+		  = component2.
+		game. = constant16
+		  = component2.
+		game. = quality
+		  = component2.
+		game. = constant16
+		  = component2.
+		game. = quality
+		  = component2.
+		game. = constant16
+		game. = quality
+		System.Single quality2 = component2.Quality
+		game.DependenciesInitialized = constant17
+		System.Single _Value = component2.LossPerSecond._Value
+		game. = quality2
+		Unity.Entities.Entity debuffEntity = component2.DebuffEntity
+		game. = _Value
+		ProjectM.SequenceGUID lowBloodSequenceGuid = component2.LowBloodSequenceGuid
+		game. = debuffEntity
+		ProjectM.PrefabGUID shareVBloodAbility = component2.ShareVBloodAbility
+		  = component2.
+		game. = lowBloodSequenceGuid
+		game. = shareVBloodAbility
+		game. = component2
+		System.Single quality3 = component2.Quality
+		game. = constant18
+		  = component2.
+		game. = quality3
+		  = component2.
+		game. = constant18
+		  = component2.
+		game. = quality3
+		  = component2.
+		game. = constant18
+		  = component2.
+		game. = quality3
+		  = component2.
+		game. = constant18
+		game. = quality3
+		  = component2.
+		System.Single quality4 = component2.Quality
+		game.DependenciesInitialized = constant19
+		System.Single _Value2 = component2.LossPerSecond._Value
+		game. = quality4
+		Unity.Entities.Entity debuffEntity2 = component2.DebuffEntity
+		game. = _Value2
+		ProjectM.SequenceGUID lowBloodSequenceGuid2 = component2.LowBloodSequenceGuid
+		game. = debuffEntity2
+		ProjectM.PrefabGUID shareVBloodAbility2 = component2.ShareVBloodAbility
+		game. = lowBloodSequenceGuid2
+		game. = shareVBloodAbility2
+		game. = local11
+
+		System.Int32 int32 = .ApplyModification<System.Int32, ProjectM.ModifiableInt>()
+		  = int32.
+
+		game.SetComponentImmediate<ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared>()
+		  = int32.
+		game. = constant27
+		  = int32.
+		game. = shareVBloodAbility2
+		  = int32.
+		game. = constant27
+		  = int32.
+		game. = shareVBloodAbility2
+		  = int32.
+		game. = constant27
+		  = int32.
+		game. = shareVBloodAbility2
+		  = int32.
+		game. = constant27
+		game. = shareVBloodAbility2
+		  = int32.
+		game.DependenciesInitialized = constant28
+		  = int32.
+		game. = shareVBloodAbility2
+		  = int32.
+		game. = constant28
+		  = int32.
+		game. = shareVBloodAbility2
+		  = int32.
+		  = int32.
+		game. = constant28
+		game. = shareVBloodAbility2
+		game. = int32
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Gameplay.Scripting.Script_BloodBuff_SunResistance/Server
+	static System.Void Update(ProjectM.Scripting.ServerGameManager& game, ProjectM.Scripting.SelfServer& self)
+
+		ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared component = .GetComponent<ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared>()
+
+		Unity.Entities.Entity owner = game.GetOwner()
+
+		ProjectM.Blood component2 = .GetComponent<ProjectM.Blood>()
+		System.Single quality = component2.Quality
+		System.Int64 local8 = 3
+		  = component2.
+		  = component2.
+		  = component2.
+		  = component2.
+		  = component2.
+		  = component2.
+		  = component2.
+		  = component2.
+
+		System.Single lerpedValue = ProjectM.Gameplay.Scripting.Script_BloodBuff_Base.GetLerpedValue()
+
+		System.Single bloodMoonBuffBonus = game.GetBloodMoonBuffBonus()
+
+		System.Boolean boolean = game.ModifyModification<System.Int32, ProjectM.ModifiableInt>()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Gameplay.Scripting.Script_BloodBuff_SunResistance/Server
+	static System.Void Destroy(ProjectM.Scripting.ServerGameManager& game, ProjectM.Scripting.SelfServer& self)
+
+		ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared component = .GetComponent<ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared>()
+
+		Unity.Entities.Entity owner = game.GetOwner()
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+		  = owner.
+
+		System.Boolean boolean = game.RemoveModification<ProjectM.ModifiableInt>()
+
+		game.SetComponentImmediate<ProjectM.Gameplay.Scripting.BloodBuff_SunResistance_DataShared>()
+		return
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: ProjectM.Gameplay.Scripting.Script_BloodBuff_SunResistance/Server
+	System.Void .ctor()
+
+		base..ctor()
+		return
+
+

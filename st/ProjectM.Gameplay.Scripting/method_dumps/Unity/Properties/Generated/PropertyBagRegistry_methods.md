@@ -1,0 +1,20 @@
+Type: PropertyBagRegistry
+
+
+	Generated Pseudocode:
+
+	Declaring Type: Unity.Properties.Generated.PropertyBagRegistry
+	static System.Void Initialize()
+		Unity.Properties.Generated.ProjectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag projectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag = new Unity.Properties.Generated.ProjectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag()
+
+		projectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag..ctor()
+		Unity.Properties.Generated.ProjectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag/HybridModel_Property hybridModel_Property = new Unity.Properties.Generated.ProjectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag/HybridModel_Property()
+
+		hybridModel_Property..ctor()
+
+		projectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag.AddProperty<UnityEngine.GameObject>(hybridModel_Property) //(Property`2 property)
+
+		Unity.Properties.PropertyBag.Register<ProjectM.Gameplay.Scripting.Script_Buff_SetHybridModel_DataClient>(projectM_Gameplay_Scripting_Script_Buff_SetHybridModel_DataClient_PropertyBag) //(ContainerPropertyBag`1 propertyBag)
+		return
+
+

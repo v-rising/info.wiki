@@ -1,0 +1,2 @@
+Type: Script_PlaySequenceWhenHasBuff_DataShared
+

@@ -1,0 +1,2 @@
+Type: AbilityThrowMultipleWithSpreadOnTick_DataServer
+

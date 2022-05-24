@@ -1,0 +1,2 @@
+Type: Item_DurabilitySettings
+

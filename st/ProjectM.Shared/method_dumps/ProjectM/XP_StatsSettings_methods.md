@@ -1,0 +1,2 @@
+Type: XP_StatsSettings
+

@@ -1,0 +1,2 @@
+Type: Script_SpawnThrowTowardsNearbyVampires_DataServer
+

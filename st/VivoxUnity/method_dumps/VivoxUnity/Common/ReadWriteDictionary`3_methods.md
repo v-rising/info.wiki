@@ -1,0 +1,256 @@
+Type: ReadWriteDictionary`3
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	TI get_Item(TK key)
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.ICollection`1<TK> keys = _items.Keys
+		return keys
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Void set_Item(TK key, TI value)
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Boolean boolean = _items.ContainsKey()
+
+		if (boolean == False)
+		    System.Collections.Generic.Dictionary`2<TK,TI> _items2 = this._items
+		    ulong local6 = 0
+
+		    if (value != 0)
+
+		        if (constant18 == 0)
+                    goto INSN_184E67E8E
+                endif
+
+		        if (constant18 == 0)
+                    goto INSN_184E67E82
+                endif
+		    else
+		    endif
+            
+
+		    System.Boolean boolean2 = _items2.ContainsValue(local6) //(TValue )
+
+		    if (boolean2 != False)
+                goto INSN_184E67E5A
+            endif
+		    System.Collections.Generic.Dictionary`2<TK,TI> _items3 = this._items
+
+		    if (value == 0)
+                goto INSN_184E67D82
+            endif
+
+		    if (constant36 == 0)
+                goto INSN_184E67EA6
+            endif
+
+		    if (constant36 == 0)
+                goto INSN_184E67E9A
+            endif
+
+		    INSN_184E67D82:
+
+		    _items3.set_Item()
+		    System.ComponentModel.PropertyChangedEventHandler propertyChangedEventHandler = new System.ComponentModel.PropertyChangedEventHandler()
+
+		    propertyChangedEventHandler..ctor()
+		    System.EventHandler`1<VivoxUnity.KeyEventArg`1<TK>> afterKeyAdded = this.AfterKeyAdded
+
+		    if (afterKeyAdded == 0)
+                goto INSN_184E67E5A
+            endif
+		    VivoxUnity.KeyEventArg`1<TK> keyEventArg = new VivoxUnity.KeyEventArg`1<TK>()
+
+		    keyEventArg..ctor()
+
+		    afterKeyAdded.Invoke(this, keyEventArg) //(Object , TEventArgs )
+		endif
+        
+		return
+		throw new System.NullReferenceException()
+
+		INSN_184E67E8E:
+
+		INSN_184E67EA6:
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Void Value_PropertyChanged(System.Object sender, System.ComponentModel.PropertyChangedEventArgs e)
+
+		if (sender == 0)
+		else
+
+		    if (constant1 == 0)
+                goto INSN_184E67AB3
+            endif
+		endif
+        
+		System.EventHandler`1<VivoxUnity.ValueEventArg`2<TK,TI>> afterValueUpdated = this.AfterValueUpdated
+
+		if (afterValueUpdated == 0)
+            goto INSN_184E67AA2
+        endif
+
+		System.String propertyName = e.PropertyName
+		VivoxUnity.ValueEventArg`2<TK,TI> valueEventArg = new VivoxUnity.ValueEventArg`2<TK,TI>()
+
+		if (valueEventArg == 0)
+            goto INSN_184E67ABF
+        endif
+
+		valueEventArg..ctor()
+
+		afterValueUpdated.Invoke(this, valueEventArg) //(Object , TEventArgs )
+
+		INSN_184E67AA2:
+		return
+
+		INSN_184E67AB3:
+
+		INSN_184E67ABF:
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Collections.Generic.ICollection`1<TK> get_Keys()
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.ICollection`1<TK> keys = _items.Keys
+		return keys
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Void Clear()
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.ICollection`1<TK> keys = _items.Keys
+		return
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Boolean ContainsKey(TK key)
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.ICollection`1<TK> keys = _items.Keys
+		return keys
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Boolean Remove(TK key)
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Boolean boolean = _items.ContainsKey(key) //(TKey )
+
+		if (boolean == False)
+		    return boolean
+		endif
+        
+		System.EventHandler`1<VivoxUnity.KeyEventArg`1<TK>> beforeKeyRemoved = this.BeforeKeyRemoved
+
+		if (beforeKeyRemoved == 0)
+            goto INSN_184E677D4
+        endif
+		VivoxUnity.KeyEventArg`1<TK> keyEventArg = new VivoxUnity.KeyEventArg`1<TK>()
+
+		keyEventArg..ctor(key) //(TK )
+
+		beforeKeyRemoved.Invoke(this, keyEventArg) //(Object , TEventArgs )
+
+		INSN_184E677D4:
+		System.Collections.Generic.Dictionary`2<TK,TI> _items2 = this._items
+
+		TI item = _items2.get_Item(key) //(TKey )
+		System.Collections.Generic.Dictionary`2<TK,TI> _items3 = this._items
+
+		System.Boolean boolean2 = _items3.Remove(key) //(TKey )
+		System.ComponentModel.PropertyChangedEventHandler propertyChangedEventHandler = new System.ComponentModel.PropertyChangedEventHandler()
+
+		propertyChangedEventHandler..ctor()
+
+		if (propertyChangedEventHandler == 0)
+            goto INSN_184E678E8
+        endif
+
+		if (constant45 == 0)
+            goto INSN_184E678DC
+        endif
+		throw new System.NullReferenceException()
+
+		INSN_184E678E8:
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Int32 get_Count()
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.ICollection`1<TK> keys = _items.Keys
+		return keys
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Collections.Generic.IEnumerator`1<TI> GetEnumerator()
+		System.Collections.Generic.Dictionary`2<TK,TI> _items = this._items
+
+		System.Collections.Generic.Dictionary`2/ValueCollection<TK,TI> values = _items.get_Values()
+
+		System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<TK,TI> enumerator = .GetEnumerator()
+		return constant11
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()
+
+		System.Collections.IEnumerator enumerator = base.GetEnumerator()
+		return enumerator
+		throw new System.NullReferenceException()
+
+
+
+	Generated Pseudocode:
+
+	Declaring Type: VivoxUnity.Common.ReadWriteDictionary`3
+	System.Void .ctor()
+		System.Collections.Generic.Dictionary`2<TK,TI> dictionary = new System.Collections.Generic.Dictionary`2<TK,TI>()
+		this._items = dictionary
+
+		base..ctor()
+		return
+
+

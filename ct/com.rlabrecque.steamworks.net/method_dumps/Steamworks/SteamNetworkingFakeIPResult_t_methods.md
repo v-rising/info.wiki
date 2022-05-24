@@ -1,0 +1,2 @@
+Type: SteamNetworkingFakeIPResult_t
+
